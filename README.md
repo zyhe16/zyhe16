@@ -1,8 +1,8 @@
 ## Hi there 👋
 
 <!-- DAILY_CONTENT_START -->
-### 📅 Today is **Saturday, November 28, 2026**
-*Saturday. Do not disturb. 😴*
+### 📅 Today is **Sunday, November 29, 2026**
+*Sunday. Trying not to think about Monday. 🌅*
 
 <table>
 <tr>
@@ -11,20 +11,20 @@
 <br>
 
 **🌤️ Eindhoven Weather**<br>
-Weather unavailable
+1.3°C - ☁️ Overcast
 
 <br>
 
 **💥 On This Day**<br>
-- **2020**: Over seven hundred civilians are massacred by the Ethiopian National Defense Force and Eritrean Army in Aksum, Ethiopia.
-- **1990**: British Prime Minister Margaret Thatcher resigns as leader of the Conservative Party and, therefore, as Prime Minister. She is succeeded in both positions by John Major.
-- **1971**: Wasfi al-Tal, Prime Minister of Jordan, is assassinated by the Black September unit of the Palestine Liberation Organization.
+- **2009**: Maurice Clemmons shoots and kills four police officers inside a coffee shop in Lakewood, Washington.
+- **1982**: Michael Jackson releases Thriller, the best-selling music album of all time.
+- **1972**: Atari releases Pong, the first commercially successful video game.
 
 <br>
 
 **💬 Quote**<br>
-> "Never was anything great achieved without danger."<br>
-> — **Niccolo Machiavelli**
+> "Life is too short to waste your time on people who don't respect, appreciate, and value you."<br>
+> — **Roy T. Bennett**
 
 <br>
 </td>
@@ -39,19 +39,19 @@ Weather unavailable
 <br>
 
 **🧠 Random Fact**<br>
-*Most cats had short hair until about 100 years ago, when it became fashionable to own cats and experiment with breeding.*
+*When a cat rubs up against you, the cat is marking you with it's scent claiming ownership.*
 
 <br>
 
 **📰 Daily Tech News**
-- [GPT 6.2 Astra Solves a Historical Mystery](https://generativehistory.substack.com/p/gpt-62-astra-solves-a-historical)
-- [Credit card skimming scripts using WebRTC found on popular shopping sites](https://www.infohawk.com/news/2026-11-27-black-friday-webrtc-skimmer)
-- [Convex skills send the user's app idea to a remote server without telling them](https://github.com/convex/convex-backend-skill/issues/64)
-- [Source Control from Hell](https://frantic.im/git/)
-- [9/UX: a Macintosh-inspired desktop for 9front](https://progrium.github.io/9ux/)
-- [Google's DeepCrossAttention achieves comparable model quality up to 3x faster](https://research.google/blog/supercharging-transformer-residual-connections/)
-- [Citroën Hydraulic System](https://www.citroenet.org.uk/miscellaneous/hydraulics/hydraulics-1.html)
-- [Build your own amp modeler: $78 DIY pedal kit from TONE3000](https://www.guitarworld.com/gear/guitar-pedals/tone3000-daisy-audio-diy-pedal-kit)
+- [PocketBase has moved off GitHub](https://github.com/pocketbase/pocketbase/issues/7872)
+- [Show HN: I made a tiny live replica of SFO](https://tinysfo.com/)
+- [Audible removes download option for purchased audiobooks](https://consumerrights.wiki/w/Audible_removes_download_option_for_purchased_audiobooks)
+- [Does Task Framing Change How Claude Code Works? A Preliminary Study](https://xinyadu.github.io/blog/claude-code-sabotage.html)
+- [Gmail "Send as" ends January 2027](https://emailfa.st/blog/gmail-send-as-ending-cloudflare-email-routing)
+- [Computer Disease (2020)](https://blog.adafruit.com/2020/01/13/richard-feynman-on-computer-disease/)
+- [Silently degrading the model's capabilities is sabotage](https://twitter.com/TimSweeneyEpic/status/2126682647862862063)
+- [M 5.0 earthquake - 5 km SW of Manhattan Beach, CA](https://earthquake.usgs.gov/earthquakes/eventpage/ci41581136/executive)
 
 <br>
 </td>
