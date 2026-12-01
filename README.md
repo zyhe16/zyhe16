@@ -1,8 +1,8 @@
 ## Hi there 👋
 
 <!-- DAILY_CONTENT_START -->
-### 📅 Today is **Monday, November 30, 2026**
-*Monday again. Coffee is mandatory. ☕*
+### 📅 Today is **Tuesday, December 01, 2026**
+*It's barely Tuesday? Okay. 😑*
 
 <table>
 <tr>
@@ -11,20 +11,20 @@
 <br>
 
 **🌤️ Eindhoven Weather**<br>
-2.9°C - 🌫️ Fog
+3.9°C - ☁️ Overcast
 
 <br>
 
 **💥 On This Day**<br>
-- **2007**: Atlasjet Flight 4203 crashes in Keçiborlu while on approach to Isparta Süleyman Demirel Airport, killing 57.
-- **1995**: U.S. President Bill Clinton visits Northern Ireland and speaks in favor of the "Northern Ireland peace process" to a huge rally at Belfast City Hall; he calls IRA fighters "yesterday's men".
-- **1981**: Cold War: In Geneva, representatives from the United States and the Soviet Union begin to negotiate intermediate-range nuclear weapon reductions in Europe. (The meetings end inconclusively on December 17.)
+- **2019**: Arsenal Women 11–1 Bristol City Women breaks the record for most goals scored in a FA Women's Super League match, with Vivianne Miedema involved in ten of the eleven Arsenal goals.
+- **2009**: The Treaty of Lisbon entered into force in the European Union.
+- **1997**: In the Indian state of Bihar, Ranvir Sena attacks the CPI (ML) Party Unity stronghold Lakshmanpur-Bathe, killing 63 lower-caste people.
 
 <br>
 
 **💬 Quote**<br>
-> "Life reflects your own thoughts back to you."<br>
-> — **Napoleon Hill**
+> "Wheels of justice grind slow but grind fine."<br>
+> — **Sun Tzu**
 
 <br>
 </td>
@@ -39,19 +39,19 @@
 <br>
 
 **🧠 Random Fact**<br>
-*When a domestic cat goes after mice, about 1 pounce in 3 results in a catch.*
+*Your cat's heart beats at a rate almost double that of yours, from 110-140 beats per minute.*
 
 <br>
 
 **📰 Daily Tech News**
-- [Claude and I Found a Dwarf Planet Candidate](https://www.joshuawolk.com/writing/claude-and-i-found-a-dwarf-planet-candidate)
-- [Cyanobacterium can adapt to simulated Martian conditions](https://bioengineer.org/simulated-martian-conditions-reshape-cyanobacterial-growth-and-lipid-metabolism-for-space-missions/)
-- [If you want failover to work well, use it often](https://bencane.com/posts/2026-11-25-failover-often/)
-- [Banned from Google?](https://bannedfromgoogle.com/)
-- [Post-Quantum Encryption Adoption](https://radar.cloudflare.com/post-quantum)
-- [TrojanMaxxing: One-shotting VLM backdoors with weight-space programming](https://arxiv.org/abs/2611.27425)
-- [Self-hosted software development factory](https://kudmitry.com/articles/self-hosted-software-development-factory/)
-- [Nearly 2B credentials exposed in a publicly accessible database](https://www.expressvpn.com/research/2billion-credentials-exposed)
+- [Initial Assessment of Anthropic's Findings on Lattice Cryptography (CIRG)](https://cirg.org/statements/1/?dedupe)
+- [Galactic quasi-polynomial quantum algorithms for integral and module lattices [pdf]](https://github.com/anthropics/formal-math/blob/main/lattices/papers/01-quasi-polynomial-quantum-algorithms.pdf)
+- [GPT-6 Astra sabotages AI safety efforts](https://openai.com/safety-alignment/misalignment-reports/covert-underperformance-on-safety-research-tasks/)
+- [Best Buy will officially sell physical media in stores again](https://media4k.pages.dev/best-buy-will-officially-sell-physical-media-in-stores-again/)
+- [CrowdGPT – A Collaboratively Trained AI](https://www.crowdgpt.net/)
+- [Cryptanalytic result from Anthropic: paper title leaked](https://twitter.com/justalexoki/status/2127397764250456277)
+- [Usb2shell: Root on Linux from a USB Plug-In](https://usb2shell.com/)
+- [Nvdriver is a clean-room, open-source Rust Linux kernel driver for Nvidia GPUs](https://github.com/QuixiAI/nvdriver)
 
 <br>
 </td>
