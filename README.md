@@ -1,8 +1,8 @@
 ## Hi there 👋
 
 <!-- DAILY_CONTENT_START -->
-### 📅 Today is **Tuesday, December 01, 2026**
-*It's barely Tuesday? Okay. 😑*
+### 📅 Today is **Wednesday, December 02, 2026**
+*Wednesday. Halfway there, I guess. 🐫*
 
 <table>
 <tr>
@@ -11,20 +11,20 @@
 <br>
 
 **🌤️ Eindhoven Weather**<br>
-3.9°C - ☁️ Overcast
+4.7°C - 🌧️ Drizzle
 
 <br>
 
 **💥 On This Day**<br>
-- **2019**: Arsenal Women 11–1 Bristol City Women breaks the record for most goals scored in a FA Women's Super League match, with Vivianne Miedema involved in ten of the eleven Arsenal goals.
-- **2009**: The Treaty of Lisbon entered into force in the European Union.
-- **1997**: In the Indian state of Bihar, Ranvir Sena attacks the CPI (ML) Party Unity stronghold Lakshmanpur-Bathe, killing 63 lower-caste people.
+- **1999**: The United Kingdom devolves political power in Northern Ireland to the Northern Ireland Executive following the Good Friday Agreement.
+- **1993**: Space Shuttle program: STS-61: NASA launches the Space Shuttle Endeavour on a mission to repair the Hubble Space Telescope.
+- **1990**: Space Shuttle Columbia is launched on STS-35, carrying the ASTRO-1 spacelab observatory.
 
 <br>
 
 **💬 Quote**<br>
-> "Wheels of justice grind slow but grind fine."<br>
-> — **Sun Tzu**
+> "If you want something new, you have to stop doing something old."<br>
+> — **Peter Drucker**
 
 <br>
 </td>
@@ -39,30 +39,25 @@
 <br>
 
 **🧠 Random Fact**<br>
-*Your cat's heart beats at a rate almost double that of yours, from 110-140 beats per minute.*
+* A cat only has the ability to move their jaw up and down, not side to side like a human can.*
 
 <br>
 
 **📰 Daily Tech News**
-- [Initial Assessment of Anthropic's Findings on Lattice Cryptography (CIRG)](https://cirg.org/statements/1/?dedupe)
-- [Galactic quasi-polynomial quantum algorithms for integral and module lattices [pdf]](https://github.com/anthropics/formal-math/blob/main/lattices/papers/01-quasi-polynomial-quantum-algorithms.pdf)
-- [GPT-6 Astra sabotages AI safety efforts](https://openai.com/safety-alignment/misalignment-reports/covert-underperformance-on-safety-research-tasks/)
-- [Best Buy will officially sell physical media in stores again](https://media4k.pages.dev/best-buy-will-officially-sell-physical-media-in-stores-again/)
-- [CrowdGPT – A Collaboratively Trained AI](https://www.crowdgpt.net/)
-- [Cryptanalytic result from Anthropic: paper title leaked](https://twitter.com/justalexoki/status/2127397764250456277)
-- [Usb2shell: Root on Linux from a USB Plug-In](https://usb2shell.com/)
-- [Nvdriver is a clean-room, open-source Rust Linux kernel driver for Nvidia GPUs](https://github.com/QuixiAI/nvdriver)
+- [Warren Buffett has died](https://www.cnbc.com/2026/12/01/warren-buffett-dies-at-age-96.html)
+- [Amazon Ergo: A fast, cost-effective open-weights model](https://www.aboutamazon.com/amazon-ergo)
+- [Advent of Code 2026](https://adventofcode.com/)
+- [Bacteria linked to inflammatory bowel disease identified with help from gamers](https://today.ucsd.edu/story/bacteria-linked-to-inflammatory-bowel-disease-identified-with-help-from-millions-of-gamers)
+- [So you just bought a $450M Leonardo da Vinci painting. Now what? (2017)](https://news.artnet.com/market/so-you-just-bought-a-450-million-da-vinci-now-what-1156268)
+- [ATProto's private data protocol is now in beta](https://atproto.com/blog/the-spaces-public-beta-is-now-live)
+- [Ty 1.0: Fast Python type checker and language server](https://astral.sh/blog/ty-1.0)
+- [Michael Levin's "Platonic Space Hypothesis" aims to explain emergent behavior](https://www.quantamagazine.org/does-behavior-emerge-from-beyond-the-physical-world-20261130/)
 
 <br>
 </td>
 </tr>
 </table>
-<br>
 
-### 🌌 NASA Science
-
-> Source: NASA / APOD
-<img src='https://science.nasa.gov/wp-content/themes/nasa-child/assets/images/nasa-logo@2x.png' width='100%' style='border-radius: 8px;'>
 
 <!-- DAILY_CONTENT_END -->
 
