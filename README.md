@@ -1,8 +1,8 @@
 ## Hi there 👋
 
 <!-- DAILY_CONTENT_START -->
-### 📅 Today is **Wednesday, December 02, 2026**
-*Wednesday. Halfway there, I guess. 🐫*
+### 📅 Today is **Thursday, December 03, 2026**
+*Thursday is just Friday Jr. 🤷‍♂️*
 
 <table>
 <tr>
@@ -11,20 +11,20 @@
 <br>
 
 **🌤️ Eindhoven Weather**<br>
-4.7°C - 🌧️ Drizzle
+7.5°C - ☁️ Overcast
 
 <br>
 
 **💥 On This Day**<br>
-- **1999**: The United Kingdom devolves political power in Northern Ireland to the Northern Ireland Executive following the Good Friday Agreement.
-- **1993**: Space Shuttle program: STS-61: NASA launches the Space Shuttle Endeavour on a mission to repair the Hubble Space Telescope.
-- **1990**: Space Shuttle Columbia is launched on STS-35, carrying the ASTRO-1 spacelab observatory.
+- **2022**: Massive power outage after Moore County substation attack that leaves 45,000 people without power for five days, leading to an FBI probe.
+- **2009**: A suicide bombing at a hotel in Mogadishu, Somalia, kills 25 people, including three ministers of the Transitional Federal Government.
+- **1994**: Sony releases the PlayStation game console in Japan.
 
 <br>
 
 **💬 Quote**<br>
-> "If you want something new, you have to stop doing something old."<br>
-> — **Peter Drucker**
+> "Intelligence is the ability to adapt to change."<br>
+> — **Stephen Hawking**
 
 <br>
 </td>
@@ -39,19 +39,19 @@
 <br>
 
 **🧠 Random Fact**<br>
-* A cat only has the ability to move their jaw up and down, not side to side like a human can.*
+*A cat's field of vision is about 200 degrees.*
 
 <br>
 
 **📰 Daily Tech News**
-- [Warren Buffett has died](https://www.cnbc.com/2026/12/01/warren-buffett-dies-at-age-96.html)
-- [Amazon Ergo: A fast, cost-effective open-weights model](https://www.aboutamazon.com/amazon-ergo)
-- [Advent of Code 2026](https://adventofcode.com/)
-- [Bacteria linked to inflammatory bowel disease identified with help from gamers](https://today.ucsd.edu/story/bacteria-linked-to-inflammatory-bowel-disease-identified-with-help-from-millions-of-gamers)
-- [So you just bought a $450M Leonardo da Vinci painting. Now what? (2017)](https://news.artnet.com/market/so-you-just-bought-a-450-million-da-vinci-now-what-1156268)
-- [ATProto's private data protocol is now in beta](https://atproto.com/blog/the-spaces-public-beta-is-now-live)
-- [Ty 1.0: Fast Python type checker and language server](https://astral.sh/blog/ty-1.0)
-- [Michael Levin's "Platonic Space Hypothesis" aims to explain emergent behavior](https://www.quantamagazine.org/does-behavior-emerge-from-beyond-the-physical-world-20261130/)
+- [Post Quantum WireGuard, WireGuard v2, ongoing AI discoveries, and so forth](https://lists.zx2c4.com/pipermail/wireguard/2026-December/009817.html)
+- [NSA advises immediate transition to post-quantum cryptography](https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4662430/nsa-advises-immediate-transition-to-post-quantum-cryptography-to-protect-nation/)
+- [What to Make of the NSA Advisory](https://words.filippo.io/nsa-advisory/)
+- [The end of freelance web development](https://marcarea.com/weblog/2026/11/04/ai-and-me)
+- [The Michigan Left is a clever highway fix for cutting left-turn crashes](https://www.jalopnik.com/2329199/highway-michigan-left-turn-crashes-median-u-turn/)
+- [Nvidia partners with SpaceX to launch datacenters into space](https://www.nextplatform.com/compute/2026/12/02/nvidia-partners-with-spacex-to-launch-datacenters-into-space/5313880)
+- [Amber Eye: a Slay the Spire engine approaching top-level play](https://8e9f.github.io/amber_eye/)
+- [Anthropic and OpenAI should release their secret internal models](https://www.dwarkesh.com/p/no-internal-external-gap)
 
 <br>
 </td>
