@@ -1,8 +1,8 @@
 ## Hi there 👋
 
 <!-- DAILY_CONTENT_START -->
-### 📅 Today is **Thursday, December 03, 2026**
-*Thursday is just Friday Jr. 🤷‍♂️*
+### 📅 Today is **Friday, December 04, 2026**
+*Friday. We made it. 🎉*
 
 <table>
 <tr>
@@ -11,20 +11,20 @@
 <br>
 
 **🌤️ Eindhoven Weather**<br>
-7.5°C - ☁️ Overcast
+Weather unavailable
 
 <br>
 
 **💥 On This Day**<br>
-- **2022**: Massive power outage after Moore County substation attack that leaves 45,000 people without power for five days, leading to an FBI probe.
-- **2009**: A suicide bombing at a hotel in Mogadishu, Somalia, kills 25 people, including three ministers of the Transitional Federal Government.
-- **1994**: Sony releases the PlayStation game console in Japan.
+- **2021**: Semeru on the Indonesian island of Java erupts, killing at least 68 people.
+- **1992**: Somali Civil War: President George H. W. Bush orders 28,000 U.S. troops to Somalia in Northeast Africa.
+- **1991**: Terry A. Anderson is released after seven years in captivity as a hostage in Beirut; he is the last and longest-held American hostage in Lebanon.
 
 <br>
 
 **💬 Quote**<br>
-> "Intelligence is the ability to adapt to change."<br>
-> — **Stephen Hawking**
+> "Nature does not hurry, yet everything is accomplished."<br>
+> — **Lao Tzu**
 
 <br>
 </td>
@@ -39,19 +39,19 @@
 <br>
 
 **🧠 Random Fact**<br>
-*A cat's field of vision is about 200 degrees.*
+*Ginger tabby cats can have freckles around their mouths and on their eyelids!*
 
 <br>
 
 **📰 Daily Tech News**
-- [Post Quantum WireGuard, WireGuard v2, ongoing AI discoveries, and so forth](https://lists.zx2c4.com/pipermail/wireguard/2026-December/009817.html)
-- [NSA advises immediate transition to post-quantum cryptography](https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4662430/nsa-advises-immediate-transition-to-post-quantum-cryptography-to-protect-nation/)
-- [What to Make of the NSA Advisory](https://words.filippo.io/nsa-advisory/)
-- [The end of freelance web development](https://marcarea.com/weblog/2026/11/04/ai-and-me)
-- [The Michigan Left is a clever highway fix for cutting left-turn crashes](https://www.jalopnik.com/2329199/highway-michigan-left-turn-crashes-median-u-turn/)
-- [Nvidia partners with SpaceX to launch datacenters into space](https://www.nextplatform.com/compute/2026/12/02/nvidia-partners-with-spacex-to-launch-datacenters-into-space/5313880)
-- [Amber Eye: a Slay the Spire engine approaching top-level play](https://8e9f.github.io/amber_eye/)
-- [Anthropic and OpenAI should release their secret internal models](https://www.dwarkesh.com/p/no-internal-external-gap)
+- [Prelude 9B open European model](https://openeurollm.eu/blog/prelude-announcement)
+- [NixOS 26.11](https://nixos.org/blog/announcements/2026/nixos-2611/)
+- [Unmodified 748B DeepSeek-v4.1-Flash on one RTX 4090](https://axel-labs.com/research/deepseek-v4-1-flash-on-one-rtx-4090)
+- [macOS 27.3: New "Accessibility" Permission Warning Is Beyond Ridiculous](https://wojciechkulik.pl/blog/macos-27-3-new-accessibility-permission-warning-is-beyond-ridiculous/)
+- [How Far Behind Are Open-Weight Models?](https://sebastianraschka.com/blog/2026/how-far-behind-are-open-weight-models.html)
+- [Rex is now available to everyone](https://www.superlogical.com/updates/rex-available-to-everyone)
+- [Post-quantum key exchange in Tailscale v1.106](https://tailscale.com/blog/pqc-key-exchange)
+- [Cloudflare will be fully post-quantum in 2027](https://blog.cloudflare.com/project-quantum-leap/)
 
 <br>
 </td>
