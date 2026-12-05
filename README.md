@@ -1,8 +1,8 @@
 ## Hi there 👋
 
 <!-- DAILY_CONTENT_START -->
-### 📅 Today is **Friday, December 04, 2026**
-*Friday. We made it. 🎉*
+### 📅 Today is **Saturday, December 05, 2026**
+*Saturday. Do not disturb. 😴*
 
 <table>
 <tr>
@@ -11,20 +11,20 @@
 <br>
 
 **🌤️ Eindhoven Weather**<br>
-Weather unavailable
+6.3°C - ⛅ Partly cloudy
 
 <br>
 
 **💥 On This Day**<br>
-- **2021**: Semeru on the Indonesian island of Java erupts, killing at least 68 people.
-- **1992**: Somali Civil War: President George H. W. Bush orders 28,000 U.S. troops to Somalia in Northeast Africa.
-- **1991**: Terry A. Anderson is released after seven years in captivity as a hostage in Beirut; he is the last and longest-held American hostage in Lebanon.
+- **2017**: The International Olympic Committee bans Russia from competing at the 2018 Winter Olympics for doping at the 2014 Winter Olympics.
+- **2007**: Westroads Mall shooting: Nineteen-year-old Robert A. Hawkins kills nine people, including himself, with a WASR-10 at a Von Maur department store in Omaha, Nebraska.
+- **2001**: Afghan leaders in Bonn come to an agreement on creating a governing authority in the aftermath of the overthrow of the Taliban regime a couple of weeks earlier during the US invasion of Afghanistan.
 
 <br>
 
 **💬 Quote**<br>
-> "Nature does not hurry, yet everything is accomplished."<br>
-> — **Lao Tzu**
+> "Routine, done for long enough and done sincerely enough, becomes more than routine. It becomes ritual—it becomes sanctified and holy."<br>
+> — **Ryan Holiday**
 
 <br>
 </td>
@@ -39,19 +39,19 @@ Weather unavailable
 <br>
 
 **🧠 Random Fact**<br>
-*Ginger tabby cats can have freckles around their mouths and on their eyelids!*
+*Cats respond most readily to names that end in an \ee\" sound."""*
 
 <br>
 
 **📰 Daily Tech News**
-- [Prelude 9B open European model](https://openeurollm.eu/blog/prelude-announcement)
-- [NixOS 26.11](https://nixos.org/blog/announcements/2026/nixos-2611/)
-- [Unmodified 748B DeepSeek-v4.1-Flash on one RTX 4090](https://axel-labs.com/research/deepseek-v4-1-flash-on-one-rtx-4090)
-- [macOS 27.3: New "Accessibility" Permission Warning Is Beyond Ridiculous](https://wojciechkulik.pl/blog/macos-27-3-new-accessibility-permission-warning-is-beyond-ridiculous/)
-- [How Far Behind Are Open-Weight Models?](https://sebastianraschka.com/blog/2026/how-far-behind-are-open-weight-models.html)
-- [Rex is now available to everyone](https://www.superlogical.com/updates/rex-available-to-everyone)
-- [Post-quantum key exchange in Tailscale v1.106](https://tailscale.com/blog/pqc-key-exchange)
-- [Cloudflare will be fully post-quantum in 2027](https://blog.cloudflare.com/project-quantum-leap/)
+- [Did AI rediscover a cryptographic attack NSA had known since 2015?](https://an.dywa.ng/ecc.html)
+- [How to find and upgrade SSH and PGP keys using P‑256, ED25519, and Curve25519](https://sethmlarson.dev/how-to-find-and-upgrade-256-bit-curve-keys)
+- [Claude still falls for old jailbreak exploits](https://spectrum.ieee.org/anthropic-ipo-security)
+- [CleanYourTV: Remove Ads and Bloat from Android TV and Google TV](https://cleanyour.tv)
+- [Into which trinitarian heresy hath ye fallen?](https://blesswrong.com)
+- [Rare books destroyed in truck crash, upending Oakland man's future](https://oaklandside.org/2026/11/25/pratum-rare-books-big-rig-crash-wuum/)
+- [Our next chapter: Thunderbird Technologies Corporation](https://blog.thunderbird.net/2026/12/our-next-chapter-thunderbird-technologies-corporation/)
+- [Measuring model capabilities for pacing the frontier](https://www.anthropic.com/research/measuring-capabilities-pacing-frontier)
 
 <br>
 </td>
