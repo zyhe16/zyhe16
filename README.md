@@ -1,8 +1,8 @@
 ## Hi there 👋
 
 <!-- DAILY_CONTENT_START -->
-### 📅 Today is **Saturday, December 05, 2026**
-*Saturday. Do not disturb. 😴*
+### 📅 Today is **Sunday, December 06, 2026**
+*Sunday. Trying not to think about Monday. 🌅*
 
 <table>
 <tr>
@@ -11,20 +11,20 @@
 <br>
 
 **🌤️ Eindhoven Weather**<br>
-6.3°C - ⛅ Partly cloudy
+4.4°C - ☁️ Overcast
 
 <br>
 
 **💥 On This Day**<br>
-- **2017**: The International Olympic Committee bans Russia from competing at the 2018 Winter Olympics for doping at the 2014 Winter Olympics.
-- **2007**: Westroads Mall shooting: Nineteen-year-old Robert A. Hawkins kills nine people, including himself, with a WASR-10 at a Von Maur department store in Omaha, Nebraska.
-- **2001**: Afghan leaders in Bonn come to an agreement on creating a governing authority in the aftermath of the overthrow of the Taliban regime a couple of weeks earlier during the US invasion of Afghanistan.
+- **2015**: Venezuelan parliamentary election: For the first time in 17 years, the United Socialist Party of Venezuela loses its majority in parliament.
+- **1989**: The École Polytechnique massacre (or Montreal Massacre): Marc Lépine, an anti-feminist gunman, murders 14 young women at the École Polytechnique in Montreal.
+- **1975**: The Troubles: Fleeing from the police, a Provisional IRA unit takes a British couple hostage in their flat on Balcombe Street, London, beginning a six-day siege.
 
 <br>
 
 **💬 Quote**<br>
-> "Routine, done for long enough and done sincerely enough, becomes more than routine. It becomes ritual—it becomes sanctified and holy."<br>
-> — **Ryan Holiday**
+> "The deeper the truth in a creative work, the longer it will live."<br>
+> — **Charlie Chaplin**
 
 <br>
 </td>
@@ -39,19 +39,19 @@
 <br>
 
 **🧠 Random Fact**<br>
-*Cats respond most readily to names that end in an \ee\" sound."""*
+*Approximately 40,000 people are bitten by cats in the U.S. annually.*
 
 <br>
 
 **📰 Daily Tech News**
-- [Did AI rediscover a cryptographic attack NSA had known since 2015?](https://an.dywa.ng/ecc.html)
-- [How to find and upgrade SSH and PGP keys using P‑256, ED25519, and Curve25519](https://sethmlarson.dev/how-to-find-and-upgrade-256-bit-curve-keys)
-- [Claude still falls for old jailbreak exploits](https://spectrum.ieee.org/anthropic-ipo-security)
-- [CleanYourTV: Remove Ads and Bloat from Android TV and Google TV](https://cleanyour.tv)
-- [Into which trinitarian heresy hath ye fallen?](https://blesswrong.com)
-- [Rare books destroyed in truck crash, upending Oakland man's future](https://oaklandside.org/2026/11/25/pratum-rare-books-big-rig-crash-wuum/)
-- [Our next chapter: Thunderbird Technologies Corporation](https://blog.thunderbird.net/2026/12/our-next-chapter-thunderbird-technologies-corporation/)
-- [Measuring model capabilities for pacing the frontier](https://www.anthropic.com/research/measuring-capabilities-pacing-frontier)
+- [Joint statement from Anthropic and OpenAI on recent advances in cryptography](https://www.anthropic.com/news/joint-statement-cryptography)
+- [OpenBridge, a modern standard for industrial UIs](https://www.openbridge.no)
+- [The bitter lesson for agent memory](https://hatchery.build/blog/the-bitter-lesson-for-agent-memory)
+- [DKIM was introduced at a unlucky time; or, happy 20 years of CVE-2008-0166](https://dreamstation.systems/personal/dkimdebian.html)
+- [Your Attention Costs $100k](https://tornikeo.com/your-attention-costs-100k/)
+- [Cryptography rumors are getting more specific](https://www.johndcook.com/blog/2026/12/05/dlp-attack/)
+- [OpenSSH: "switch default key type generated to ECDSA NISTP384"](https://github.com/openssh/openssh-portable/commit/5b63da24d393ec5f08ec4371e09b692fc86587a8)
+- [Mistral Vibe: The coding agent for chonky codebases](https://mistral.ai/products/vibe/)
 
 <br>
 </td>
