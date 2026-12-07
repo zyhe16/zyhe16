@@ -1,8 +1,8 @@
 ## Hi there 👋
 
 <!-- DAILY_CONTENT_START -->
-### 📅 Today is **Sunday, December 06, 2026**
-*Sunday. Trying not to think about Monday. 🌅*
+### 📅 Today is **Monday, December 07, 2026**
+*Monday again. Coffee is mandatory. ☕*
 
 <table>
 <tr>
@@ -11,20 +11,20 @@
 <br>
 
 **🌤️ Eindhoven Weather**<br>
-4.4°C - ☁️ Overcast
+4.5°C - ☁️ Overcast
 
 <br>
 
 **💥 On This Day**<br>
-- **2015**: Venezuelan parliamentary election: For the first time in 17 years, the United Socialist Party of Venezuela loses its majority in parliament.
-- **1989**: The École Polytechnique massacre (or Montreal Massacre): Marc Lépine, an anti-feminist gunman, murders 14 young women at the École Polytechnique in Montreal.
-- **1975**: The Troubles: Fleeing from the police, a Provisional IRA unit takes a British couple hostage in their flat on Balcombe Street, London, beginning a six-day siege.
+- **2017**: Aztec High School shooting: William Atchison kills two students at his former high school.
+- **1995**: An Air Saint Martin (now Air Caraïbes) Beechcraft 1900 crashes near the Haitian commune of Belle Anse, killing 20.
+- **1993**: Long Island Rail Road shooting: Passenger Colin Ferguson murders six people and injures 19 others on the LIRR in Nassau County, New York.
 
 <br>
 
 **💬 Quote**<br>
-> "The deeper the truth in a creative work, the longer it will live."<br>
-> — **Charlie Chaplin**
+> "Code is like humor. When you have to explain it, it's bad."<br>
+> — **Cory House**
 
 <br>
 </td>
@@ -39,19 +39,19 @@
 <br>
 
 **🧠 Random Fact**<br>
-*Approximately 40,000 people are bitten by cats in the U.S. annually.*
+*A cat's smell is their strongest sense, and they rely on this leading sense to identify people and objects; a feline's sense of smell is 14x better than a human's.*
 
 <br>
 
 **📰 Daily Tech News**
-- [Joint statement from Anthropic and OpenAI on recent advances in cryptography](https://www.anthropic.com/news/joint-statement-cryptography)
-- [OpenBridge, a modern standard for industrial UIs](https://www.openbridge.no)
-- [The bitter lesson for agent memory](https://hatchery.build/blog/the-bitter-lesson-for-agent-memory)
-- [DKIM was introduced at a unlucky time; or, happy 20 years of CVE-2008-0166](https://dreamstation.systems/personal/dkimdebian.html)
-- [Your Attention Costs $100k](https://tornikeo.com/your-attention-costs-100k/)
-- [Cryptography rumors are getting more specific](https://www.johndcook.com/blog/2026/12/05/dlp-attack/)
-- [OpenSSH: "switch default key type generated to ECDSA NISTP384"](https://github.com/openssh/openssh-portable/commit/5b63da24d393ec5f08ec4371e09b692fc86587a8)
-- [Mistral Vibe: The coding agent for chonky codebases](https://mistral.ai/products/vibe/)
+- [Making open-source models reliable research assistants for mathematicians](https://hy.tencent.ai/research/hymath?langVersion=en)
+- [Open source firmware for MediaTek MT7601U USB WiFi cards](https://github.com/matu6968/open-mt7601u-fw)
+- [Data centers in space don't work](https://postquantum.com/quantum-computing/quantum-ai-data-centers-space/)
+- [Cracking the cryptogram in a Zürich law firm's window](https://www.dogatekin.com/blog/zurich-cryptogram/)
+- [Show HN: German Enigma Machine Walkthrough](https://raemond.com/enigma/)
+- [I randomly started caring about coconut water](https://natewooding.com/blog/how-i-randomly-started-caring-about-coconut-water.html)
+- [LLM UI smells and how to avoid them](https://gist.github.com/birep/bb865b2799d3f86d55fde62d7911afbb)
+- [How fast can you break an elliptic curve?](https://ecdlp.live/)
 
 <br>
 </td>
