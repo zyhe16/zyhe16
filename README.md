@@ -1,8 +1,8 @@
 ## Hi there 👋
 
 <!-- DAILY_CONTENT_START -->
-### 📅 Today is **Monday, December 07, 2026**
-*Monday again. Coffee is mandatory. ☕*
+### 📅 Today is **Tuesday, December 08, 2026**
+*It's barely Tuesday? Okay. 😑*
 
 <table>
 <tr>
@@ -11,20 +11,20 @@
 <br>
 
 **🌤️ Eindhoven Weather**<br>
-4.5°C - ☁️ Overcast
+1.9°C - ☁️ Overcast
 
 <br>
 
 **💥 On This Day**<br>
-- **2017**: Aztec High School shooting: William Atchison kills two students at his former high school.
-- **1995**: An Air Saint Martin (now Air Caraïbes) Beechcraft 1900 crashes near the Haitian commune of Belle Anse, killing 20.
-- **1993**: Long Island Rail Road shooting: Passenger Colin Ferguson murders six people and injures 19 others on the LIRR in Nassau County, New York.
+- **2019**: First confirmed case of COVID-19 in China.
+- **2013**: Metallica performs a show in Antarctica, making them the first musical act to perform on all seven continents.
+- **2010**: The Japanese solar-sail spacecraft IKAROS passes the planet Venus at a distance of about 80,800 km (50,200 mi).
 
 <br>
 
 **💬 Quote**<br>
-> "Code is like humor. When you have to explain it, it's bad."<br>
-> — **Cory House**
+> "Every act of creation is first an act of destruction."<br>
+> — **Pablo Picasso**
 
 <br>
 </td>
@@ -39,19 +39,19 @@
 <br>
 
 **🧠 Random Fact**<br>
-*A cat's smell is their strongest sense, and they rely on this leading sense to identify people and objects; a feline's sense of smell is 14x better than a human's.*
+*Ailurophile is the word cat lovers are officially called.*
 
 <br>
 
 **📰 Daily Tech News**
-- [Making open-source models reliable research assistants for mathematicians](https://hy.tencent.ai/research/hymath?langVersion=en)
-- [Open source firmware for MediaTek MT7601U USB WiFi cards](https://github.com/matu6968/open-mt7601u-fw)
-- [Data centers in space don't work](https://postquantum.com/quantum-computing/quantum-ai-data-centers-space/)
-- [Cracking the cryptogram in a Zürich law firm's window](https://www.dogatekin.com/blog/zurich-cryptogram/)
-- [Show HN: German Enigma Machine Walkthrough](https://raemond.com/enigma/)
-- [I randomly started caring about coconut water](https://natewooding.com/blog/how-i-randomly-started-caring-about-coconut-water.html)
-- [LLM UI smells and how to avoid them](https://gist.github.com/birep/bb865b2799d3f86d55fde62d7911afbb)
-- [How fast can you break an elliptic curve?](https://ecdlp.live/)
+- [Unprivileged users can hijack TCP ports on Linux kernels since 4.11](https://www.openwall.com/lists/oss-security/2026/12/07/3)
+- [Thank You HN: Six Years of Mathematics](https://news.ycombinator.com/item?id=50798828)
+- [21-Year-Old Linux Kernel Flaw Enables Firewall Bypass via Crafted IPv6 Packets](https://orca.security/resources/blog/21-year-old-linux-kernel-flaw-enables-firewall-bypass-via-crafted-ipv6-packets/)
+- [Beyond the Theorem Economy](https://davidbessis.substack.com/p/beyond-the-theorem-economy)
+- [AI circular financing, mapped: is there an AI bubble?](https://ai-circular-economy.com/)
+- [Cohere Transcribe 2: Open-Weight Speech Recognition](https://cohere.com/blog/transcribe-2)
+- [They are vibecoding in the field](https://fig.blue/posts/they-are-vibecoding-in-the-field/)
+- [Ask HN: Is Learning a Waste of Time?](https://news.ycombinator.com/item?id=50797973)
 
 <br>
 </td>
