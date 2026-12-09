@@ -1,8 +1,8 @@
 ## Hi there 👋
 
 <!-- DAILY_CONTENT_START -->
-### 📅 Today is **Tuesday, December 08, 2026**
-*It's barely Tuesday? Okay. 😑*
+### 📅 Today is **Wednesday, December 09, 2026**
+*Wednesday. Halfway there, I guess. 🐫*
 
 <table>
 <tr>
@@ -11,20 +11,20 @@
 <br>
 
 **🌤️ Eindhoven Weather**<br>
-1.9°C - ☁️ Overcast
+2.7°C - 🌧️ Drizzle
 
 <br>
 
 **💥 On This Day**<br>
-- **2019**: First confirmed case of COVID-19 in China.
-- **2013**: Metallica performs a show in Antarctica, making them the first musical act to perform on all seven continents.
-- **2010**: The Japanese solar-sail spacecraft IKAROS passes the planet Venus at a distance of about 80,800 km (50,200 mi).
+- **2016**: President Park Geun-hye of South Korea is impeached by the country's National Assembly in response to a major political scandal.
+- **2013**: At least seven are dead and 63 are injured following a train accident near Bintaro, Indonesia.
+- **1996**: Gwen Jacob is acquitted of committing an indecent act, giving women the right to be topless in Ontario, Canada.
 
 <br>
 
 **💬 Quote**<br>
-> "Every act of creation is first an act of destruction."<br>
-> — **Pablo Picasso**
+> "The only way to do great work is to love what you do."<br>
+> — **Steve Jobs**
 
 <br>
 </td>
@@ -39,19 +39,19 @@
 <br>
 
 **🧠 Random Fact**<br>
-*Ailurophile is the word cat lovers are officially called.*
+*Spanish-Jewish folklore recounts that Adam’s first wife, Lilith, became a black vampire cat, sucking the blood from sleeping babies. This may be the root of the superstition that a cat will smother a sleeping baby or suck out the child’s breath.*
 
 <br>
 
 **📰 Daily Tech News**
-- [Unprivileged users can hijack TCP ports on Linux kernels since 4.11](https://www.openwall.com/lists/oss-security/2026/12/07/3)
-- [Thank You HN: Six Years of Mathematics](https://news.ycombinator.com/item?id=50798828)
-- [21-Year-Old Linux Kernel Flaw Enables Firewall Bypass via Crafted IPv6 Packets](https://orca.security/resources/blog/21-year-old-linux-kernel-flaw-enables-firewall-bypass-via-crafted-ipv6-packets/)
-- [Beyond the Theorem Economy](https://davidbessis.substack.com/p/beyond-the-theorem-economy)
-- [AI circular financing, mapped: is there an AI bubble?](https://ai-circular-economy.com/)
-- [Cohere Transcribe 2: Open-Weight Speech Recognition](https://cohere.com/blog/transcribe-2)
-- [They are vibecoding in the field](https://fig.blue/posts/they-are-vibecoding-in-the-field/)
-- [Ask HN: Is Learning a Waste of Time?](https://news.ycombinator.com/item?id=50797973)
+- [After the Lead Detonation in Iowa](https://www.science.org/content/blog-post/after-lead-detonation-iowa)
+- [Nano Banana 3](https://blog.google/innovation-and-ai/models-and-research/gemini-models/nano-banana-3/)
+- [GameStop sells Bitcoin stake for over $300M loss](https://investor.gamestop.com/news-releases/news-details/2026/GameStop-Discloses-Third-Quarter-2026-Results/default.aspx)
+- [Un cri de Cœur chiffré: restricting LLM usage for cryptography research is bad](https://web.eecs.umich.edu/~paulgrub/essay.html)
+- [Vega](https://www.nianticspatial.com/blog/vega)
+- [On Donald Knuth’s lecture “Claude and The Art of Computer Programming”](https://www.lesswrong.com/posts/g4fRpj6S9joAhSkWk/donald-knuth-near-the-end)
+- [State of AI, 2026](https://openrouter.ai/state-of-ai/2026)
+- [The New Autodidacts](https://yalereview.org/article/charlie-tyson-new-autodidacts)
 
 <br>
 </td>
