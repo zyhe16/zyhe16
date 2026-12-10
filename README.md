@@ -1,8 +1,8 @@
 ## Hi there 👋
 
 <!-- DAILY_CONTENT_START -->
-### 📅 Today is **Wednesday, December 09, 2026**
-*Wednesday. Halfway there, I guess. 🐫*
+### 📅 Today is **Thursday, December 10, 2026**
+*Thursday is just Friday Jr. 🤷‍♂️*
 
 <table>
 <tr>
@@ -11,20 +11,20 @@
 <br>
 
 **🌤️ Eindhoven Weather**<br>
-2.7°C - 🌧️ Drizzle
+8.3°C - ☁️ Overcast
 
 <br>
 
 **💥 On This Day**<br>
-- **2016**: President Park Geun-hye of South Korea is impeached by the country's National Assembly in response to a major political scandal.
-- **2013**: At least seven are dead and 63 are injured following a train accident near Bintaro, Indonesia.
-- **1996**: Gwen Jacob is acquitted of committing an indecent act, giving women the right to be topless in Ontario, Canada.
+- **2014**: Palestinian minister Ziad Abu Ein is killed after the suppression of a demonstration by Israeli forces in the village (Turmus'ayya) in Ramallah.
+- **1996**: The new Constitution of South Africa is promulgated by Nelson Mandela.
+- **1991**: The Nagorno-Karabakh independence referendum is held, with 99.98% voting in favor of independence.
 
 <br>
 
 **💬 Quote**<br>
-> "The only way to do great work is to love what you do."<br>
-> — **Steve Jobs**
+> "Enjoy life. There's plenty of time to be dead."<br>
+> — **Hans Christian Andersen**
 
 <br>
 </td>
@@ -39,19 +39,19 @@
 <br>
 
 **🧠 Random Fact**<br>
-*Spanish-Jewish folklore recounts that Adam’s first wife, Lilith, became a black vampire cat, sucking the blood from sleeping babies. This may be the root of the superstition that a cat will smother a sleeping baby or suck out the child’s breath.*
+*Cats sleep 16 to 18 hours per day. When cats are asleep, they are still alert to incoming stimuli. If you poke the tail of a sleeping cat, it will respond accordingly.*
 
 <br>
 
 **📰 Daily Tech News**
-- [After the Lead Detonation in Iowa](https://www.science.org/content/blog-post/after-lead-detonation-iowa)
-- [Nano Banana 3](https://blog.google/innovation-and-ai/models-and-research/gemini-models/nano-banana-3/)
-- [GameStop sells Bitcoin stake for over $300M loss](https://investor.gamestop.com/news-releases/news-details/2026/GameStop-Discloses-Third-Quarter-2026-Results/default.aspx)
-- [Un cri de Cœur chiffré: restricting LLM usage for cryptography research is bad](https://web.eecs.umich.edu/~paulgrub/essay.html)
-- [Vega](https://www.nianticspatial.com/blog/vega)
-- [On Donald Knuth’s lecture “Claude and The Art of Computer Programming”](https://www.lesswrong.com/posts/g4fRpj6S9joAhSkWk/donald-knuth-near-the-end)
-- [State of AI, 2026](https://openrouter.ai/state-of-ai/2026)
-- [The New Autodidacts](https://yalereview.org/article/charlie-tyson-new-autodidacts)
+- [The internet needs new locks. Don't let NSA pick them](https://soghoian.net/blog/internet-needs-new-locks/)
+- [Olo – A whole desktop for Linux, in the spirit of BeOS](https://olo-desktop.com/)
+- [After Oakland installed classroom air purifiers, kids missed less school](https://oaklandside.org/2026/12/04/after-oakland-installed-classroom-air-purifiers-kids-missed-less-school/)
+- [Theta – A foundation model trained on neural network weights directly](https://weightspacelabs.ai/theta/)
+- [.NET Framework flaw lets unauthenticated attackers run code](https://radar.cloudflare.com/zero-wire/dotnet-framework-aspnet-iis-rce)
+- [GPUI Has Its Own Repository](https://zed.dev/blog/gpui-own-repository)
+- [Cisco Secure Email Gateway: unauthenticated root RCE under active exploitation](https://sec.cloudapps.cisco.com/security/center/content/CiscoSecurityAdvisory/cisco-sa-esa-code-inj-8zUTerfW)
+- [LibreOffice downloads and donations surge as Europe grows wary of US tech](https://www.theregister.com/software/2026/12/08/libreoffice-downloads-and-donations-surge-as-europe-grows-wary-of-us-tech/5315394)
 
 <br>
 </td>
