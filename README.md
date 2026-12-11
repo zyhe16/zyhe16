@@ -1,8 +1,8 @@
 ## Hi there 👋
 
 <!-- DAILY_CONTENT_START -->
-### 📅 Today is **Thursday, December 10, 2026**
-*Thursday is just Friday Jr. 🤷‍♂️*
+### 📅 Today is **Friday, December 11, 2026**
+*Friday. We made it. 🎉*
 
 <table>
 <tr>
@@ -11,20 +11,20 @@
 <br>
 
 **🌤️ Eindhoven Weather**<br>
-8.3°C - ☁️ Overcast
+7.2°C - ⛅ Partly cloudy
 
 <br>
 
 **💥 On This Day**<br>
-- **2014**: Palestinian minister Ziad Abu Ein is killed after the suppression of a demonstration by Israeli forces in the village (Turmus'ayya) in Ramallah.
-- **1996**: The new Constitution of South Africa is promulgated by Nelson Mandela.
-- **1991**: The Nagorno-Karabakh independence referendum is held, with 99.98% voting in favor of independence.
+- **2006**: Felipe Calderón, the president of Mexico, launches a military-led offensive to put down the drug cartel violence in the state of Michoacán. This effort is often regarded as the first event in the Mexican drug war.
+- **2005**: Cronulla riots: Thousands of White Australians demonstrate against ethnic violence resulting in a riot against anyone thought to be Lebanese in Cronulla, New South Wales; these are followed up by retaliatory ethnic attacks on Cronulla.
+- **1997**: The Kyoto Protocol, an agreement committing countries to reduce greenhouse gas emissions, opens for signature.
 
 <br>
 
 **💬 Quote**<br>
-> "Enjoy life. There's plenty of time to be dead."<br>
-> — **Hans Christian Andersen**
+> "Be brave to stand for what you believe in even if you stand alone."<br>
+> — **Roy T. Bennett**
 
 <br>
 </td>
@@ -39,19 +39,19 @@
 <br>
 
 **🧠 Random Fact**<br>
-*Cats sleep 16 to 18 hours per day. When cats are asleep, they are still alert to incoming stimuli. If you poke the tail of a sleeping cat, it will respond accordingly.*
+*The Maine Coon is 4 to 5 times larger than the Singapura, the smallest breed of cat.*
 
 <br>
 
 **📰 Daily Tech News**
-- [The internet needs new locks. Don't let NSA pick them](https://soghoian.net/blog/internet-needs-new-locks/)
-- [Olo – A whole desktop for Linux, in the spirit of BeOS](https://olo-desktop.com/)
-- [After Oakland installed classroom air purifiers, kids missed less school](https://oaklandside.org/2026/12/04/after-oakland-installed-classroom-air-purifiers-kids-missed-less-school/)
-- [Theta – A foundation model trained on neural network weights directly](https://weightspacelabs.ai/theta/)
-- [.NET Framework flaw lets unauthenticated attackers run code](https://radar.cloudflare.com/zero-wire/dotnet-framework-aspnet-iis-rce)
-- [GPUI Has Its Own Repository](https://zed.dev/blog/gpui-own-repository)
-- [Cisco Secure Email Gateway: unauthenticated root RCE under active exploitation](https://sec.cloudapps.cisco.com/security/center/content/CiscoSecurityAdvisory/cisco-sa-esa-code-inj-8zUTerfW)
-- [LibreOffice downloads and donations surge as Europe grows wary of US tech](https://www.theregister.com/software/2026/12/08/libreoffice-downloads-and-donations-surge-as-europe-grows-wary-of-us-tech/5315394)
+- [GitLab pushes a prompt injection to every instance](https://blog.dera.page/posts/gitlab-pushes-a-prompt-injection-to-every-instance/)
+- [Romacs: Emacs in Rust, 180x Faster and Finally Multi-threaded](https://thanosapollo.org/posts/romacs-intro/)
+- [Bring back netbooks please](https://jetgirl.art/bring-back-netbooks-please/)
+- [Gemini Transcribe 1](https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-transcribe-1/)
+- [Attention really is all you need](https://nickalexander.org/attention-really-is-all-you-need.html)
+- [Evangelion UI](https://www.ff.bio/ui/evangelion)
+- [Breaking HDCP 2.x – Part 1: Keys in the Firmware](https://binary.ninja/2026/12/10/breaking-hdcp-2x-keys-in-the-firmware.html)
+- [Visualizing code helps a lot](https://www.robimoller.com/blog/article/2026/12/visualizing-code-helps-a-lot)
 
 <br>
 </td>
