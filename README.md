@@ -1,8 +1,8 @@
 ## Hi there 👋
 
 <!-- DAILY_CONTENT_START -->
-### 📅 Today is **Friday, December 11, 2026**
-*Friday. We made it. 🎉*
+### 📅 Today is **Saturday, December 12, 2026**
+*Saturday. Do not disturb. 😴*
 
 <table>
 <tr>
@@ -11,20 +11,20 @@
 <br>
 
 **🌤️ Eindhoven Weather**<br>
-7.2°C - ⛅ Partly cloudy
+3.4°C - ⛅ Partly cloudy
 
 <br>
 
 **💥 On This Day**<br>
-- **2006**: Felipe Calderón, the president of Mexico, launches a military-led offensive to put down the drug cartel violence in the state of Michoacán. This effort is often regarded as the first event in the Mexican drug war.
-- **2005**: Cronulla riots: Thousands of White Australians demonstrate against ethnic violence resulting in a riot against anyone thought to be Lebanese in Cronulla, New South Wales; these are followed up by retaliatory ethnic attacks on Cronulla.
-- **1997**: The Kyoto Protocol, an agreement committing countries to reduce greenhouse gas emissions, opens for signature.
+- **2024**: Indian Grandmaster Gukesh Dommaraju became the undisputed World Chess Champion in a tournament held in Singapore, making him the 18th and the youngest champion in chess history.
+- **2000**: The United States Supreme Court releases its decision in Bush v. Gore.
+- **1979**: Coup d'état of December Twelfth occurs in South Korea.
 
 <br>
 
 **💬 Quote**<br>
-> "Be brave to stand for what you believe in even if you stand alone."<br>
-> — **Roy T. Bennett**
+> "The only way to do great work is to love what you do."<br>
+> — **Steve Jobs**
 
 <br>
 </td>
@@ -39,19 +39,19 @@
 <br>
 
 **🧠 Random Fact**<br>
-*The Maine Coon is 4 to 5 times larger than the Singapura, the smallest breed of cat.*
+*Cat families usually play best in even numbers. Cats and kittens should be acquired in pairs whenever possible.*
 
 <br>
 
 **📰 Daily Tech News**
-- [GitLab pushes a prompt injection to every instance](https://blog.dera.page/posts/gitlab-pushes-a-prompt-injection-to-every-instance/)
-- [Romacs: Emacs in Rust, 180x Faster and Finally Multi-threaded](https://thanosapollo.org/posts/romacs-intro/)
-- [Bring back netbooks please](https://jetgirl.art/bring-back-netbooks-please/)
-- [Gemini Transcribe 1](https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-transcribe-1/)
-- [Attention really is all you need](https://nickalexander.org/attention-really-is-all-you-need.html)
-- [Evangelion UI](https://www.ff.bio/ui/evangelion)
-- [Breaking HDCP 2.x – Part 1: Keys in the Firmware](https://binary.ninja/2026/12/10/breaking-hdcp-2x-keys-in-the-firmware.html)
-- [Visualizing code helps a lot](https://www.robimoller.com/blog/article/2026/12/visualizing-code-helps-a-lot)
+- [GPT-6.3 Astra](https://openai.com/index/introducing-gpt-6-3-astra/)
+- [Portable Markdown – A PDF Alternative](https://portablemarkdown.com)
+- [Cosmopolitan v5.0](https://github.com/jart/cosmopolitan/releases/tag/5.0.0)
+- [PostHog got attacked and what we're doing about it](https://posthog.com/blog/posthog-attack-dec-2026)
+- [Show HN: I built a retro game console for my kids](https://simedw.com/2026/12/10/skiva-retro-console/)
+- [Jank is being renamed to ClojureNative](https://jank-lang.org/blog/2026-12-11-clojurenative/)
+- [Detecting unreported random number generation in scientific papers](https://moreisdifferent.blog/p/detecting-random-number-generator)
+- [OpenFace – A permanent archive for open-source AI models](https://openface.co/)
 
 <br>
 </td>
