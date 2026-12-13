@@ -1,8 +1,8 @@
 ## Hi there 👋
 
 <!-- DAILY_CONTENT_START -->
-### 📅 Today is **Saturday, December 12, 2026**
-*Saturday. Do not disturb. 😴*
+### 📅 Today is **Sunday, December 13, 2026**
+*Sunday. Trying not to think about Monday. 🌅*
 
 <table>
 <tr>
@@ -11,14 +11,14 @@
 <br>
 
 **🌤️ Eindhoven Weather**<br>
-3.4°C - ⛅ Partly cloudy
+5.3°C - 🌧️ Drizzle
 
 <br>
 
 **💥 On This Day**<br>
-- **2024**: Indian Grandmaster Gukesh Dommaraju became the undisputed World Chess Champion in a tournament held in Singapore, making him the 18th and the youngest champion in chess history.
-- **2000**: The United States Supreme Court releases its decision in Bush v. Gore.
-- **1979**: Coup d'état of December Twelfth occurs in South Korea.
+- **2007**: The Treaty of Lisbon is signed by the EU member states to amend both the Treaty of Rome and the Maastricht Treaty which together form the constitutional basis of the EU. The Treaty of Lisbon is effective from 1 December 2009.
+- **1981**: General Wojciech Jaruzelski declares martial law in Poland, largely due to the actions by Solidarity.
+- **1968**: Brazilian President Artur da Costa e Silva issues AI-5 (Institutional Act No. 5), enabling government by decree and suspending habeas corpus.
 
 <br>
 
@@ -39,19 +39,19 @@
 <br>
 
 **🧠 Random Fact**<br>
-*Cat families usually play best in even numbers. Cats and kittens should be acquired in pairs whenever possible.*
+*Abraham Lincoln loved cats. He had four of them while he lived in the White House.*
 
 <br>
 
 **📰 Daily Tech News**
-- [GPT-6.3 Astra](https://openai.com/index/introducing-gpt-6-3-astra/)
-- [Portable Markdown – A PDF Alternative](https://portablemarkdown.com)
-- [Cosmopolitan v5.0](https://github.com/jart/cosmopolitan/releases/tag/5.0.0)
-- [PostHog got attacked and what we're doing about it](https://posthog.com/blog/posthog-attack-dec-2026)
-- [Show HN: I built a retro game console for my kids](https://simedw.com/2026/12/10/skiva-retro-console/)
-- [Jank is being renamed to ClojureNative](https://jank-lang.org/blog/2026-12-11-clojurenative/)
-- [Detecting unreported random number generation in scientific papers](https://moreisdifferent.blog/p/detecting-random-number-generator)
-- [OpenFace – A permanent archive for open-source AI models](https://openface.co/)
+- [I found re-used images in Alzheimer's papers](https://science.caseyhandmer.com/alzheimers/)
+- [OpenAI's proof of the Extended Riemann Hypothesis passes lean checks](https://math.mit.edu/~drew/erh/)
+- [The abc conjecture [pdf]](https://github.com/openai/math/blob/main/preprints/The-abc-conjecture-December-11-2026/paper.pdf)
+- [Why JRR Tolkien never goes out of date](https://economist.com/culture/2026/12/10/why-jrr-tolkien-never-goes-out-of-date)
+- [Zinc: An OCaml Bytecode CPU on FPGA](https://www.tunbury.org/2026/12/02/zinc-fpga/)
+- [TableTop-Beamer: Atmospheric projection mapping for tabletop board games](https://github.com/McFredward/TableTop-Beamer)
+- [MediaTek AP driver: WPA2/WPA3 auth bypass, SAE key recovery, pre-auth DoS, more](https://www.openwall.com/lists/oss-security/2026/12/12/5)
+- [Acorn Computers co-founder Chris Curry dies aged 80](https://www.bbc.co.uk/news/articles/cw62p1pevy79o)
 
 <br>
 </td>
