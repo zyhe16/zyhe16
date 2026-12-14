@@ -1,8 +1,8 @@
 ## Hi there 👋
 
 <!-- DAILY_CONTENT_START -->
-### 📅 Today is **Sunday, December 13, 2026**
-*Sunday. Trying not to think about Monday. 🌅*
+### 📅 Today is **Monday, December 14, 2026**
+*Monday again. Coffee is mandatory. ☕*
 
 <table>
 <tr>
@@ -11,20 +11,20 @@
 <br>
 
 **🌤️ Eindhoven Weather**<br>
-5.3°C - 🌧️ Drizzle
+7.9°C - ☁️ Overcast
 
 <br>
 
 **💥 On This Day**<br>
-- **2007**: The Treaty of Lisbon is signed by the EU member states to amend both the Treaty of Rome and the Maastricht Treaty which together form the constitutional basis of the EU. The Treaty of Lisbon is effective from 1 December 2009.
-- **1981**: General Wojciech Jaruzelski declares martial law in Poland, largely due to the actions by Solidarity.
-- **1968**: Brazilian President Artur da Costa e Silva issues AI-5 (Institutional Act No. 5), enabling government by decree and suspending habeas corpus.
+- **2020**: A total solar eclipse is visible from parts of the South Pacific Ocean, southern South America, and the South Atlantic Ocean.
+- **1994**: Construction begins on the Three Gorges Dam on the Yangtze river.
+- **1986**: Qasba Aligarh massacre: Over 400 Muhajirs killed in revenge killings in Qasba colony after a raid on Pashtun heroin processing and distribution center in Sohrab Goth by the security forces.
 
 <br>
 
 **💬 Quote**<br>
-> "The only way to do great work is to love what you do."<br>
-> — **Steve Jobs**
+> "Not everything that weighs you down is yours to carry."<br>
+> — **Unknown**
 
 <br>
 </td>
@@ -39,19 +39,19 @@
 <br>
 
 **🧠 Random Fact**<br>
-*Abraham Lincoln loved cats. He had four of them while he lived in the White House.*
+*The life expectancy of cats has nearly doubled over the last fifty years.*
 
 <br>
 
 **📰 Daily Tech News**
-- [I found re-used images in Alzheimer's papers](https://science.caseyhandmer.com/alzheimers/)
-- [OpenAI's proof of the Extended Riemann Hypothesis passes lean checks](https://math.mit.edu/~drew/erh/)
-- [The abc conjecture [pdf]](https://github.com/openai/math/blob/main/preprints/The-abc-conjecture-December-11-2026/paper.pdf)
-- [Why JRR Tolkien never goes out of date](https://economist.com/culture/2026/12/10/why-jrr-tolkien-never-goes-out-of-date)
-- [Zinc: An OCaml Bytecode CPU on FPGA](https://www.tunbury.org/2026/12/02/zinc-fpga/)
-- [TableTop-Beamer: Atmospheric projection mapping for tabletop board games](https://github.com/McFredward/TableTop-Beamer)
-- [MediaTek AP driver: WPA2/WPA3 auth bypass, SAE key recovery, pre-auth DoS, more](https://www.openwall.com/lists/oss-security/2026/12/12/5)
-- [Acorn Computers co-founder Chris Curry dies aged 80](https://www.bbc.co.uk/news/articles/cw62p1pevy79o)
+- [Linux for M4 Macs with Vulkan 1.4; M5 Launch Imminent; Gravity Linux Release](https://gravitylinux.org/blog/m4-release/)
+- [Why I Am Leaving Canonical](https://vurt.org/articles/leaving-canonical/)
+- [Ask HN: What are you working on? (December 2026)](https://news.ycombinator.com/item?id=50880426)
+- [Ancient DNA shows no sign of modern dog breeds until the Middle Ages](https://arstechnica.com/science/2026/12/europes-dog-breeds-can-be-traced-back-to-the-middle-ages/)
+- [Native macOS on OnePlus Pad 2 Pro](https://github.com/yzddmr6/onepluspad-2pro-macos/blob/main/README.en.md)
+- [The SØPHIA Android app can spot undercover cop cars using WiFi and Bluetooth](https://www.thedrive.com/news/your-phone-can-spot-undercover-cop-cars-for-you-using-wifi-and-bluetooth)
+- [Google Fi adds Verizon as a second 5G network](https://blog.google/products-and-platforms/products/google-fi-wireless/super-network/)
+- [The first week of 23/5 overnight trading](https://massive.com/blog/inside-the-first-week-of-23-5-overnight-trading)
 
 <br>
 </td>
