@@ -1,8 +1,8 @@
 ## Hi there 👋
 
 <!-- DAILY_CONTENT_START -->
-### 📅 Today is **Tuesday, December 15, 2026**
-*It's barely Tuesday? Okay. 😑*
+### 📅 Today is **Wednesday, December 16, 2026**
+*Wednesday. Halfway there, I guess. 🐫*
 
 <table>
 <tr>
@@ -11,20 +11,20 @@
 <br>
 
 **🌤️ Eindhoven Weather**<br>
-11.0°C - ☁️ Overcast
+10.2°C - 🌧️ Drizzle
 
 <br>
 
 **💥 On This Day**<br>
-- **2010**: A boat carrying 90 asylum seekers crashes into rocks off the coast of Christmas Island, Australia, killing 48 people.
-- **1981**: A suicide car bombing targeting the Iraqi embassy in Beirut, Lebanon, levels the embassy and kills 61 people, including Iraq's ambassador to Lebanon. The attack is considered the first modern suicide bombing.
-- **1978**: U.S. President Jimmy Carter announces that the United States will recognize the People's Republic of China and sever diplomatic relations with the Republic of China (Taiwan).
+- **2024**: The Abundant Life Christian School shooting in Madison, Wisconsin, United States, takes place, resulting in the death of three people.
+- **1972**: The Constitution of the People's Republic of Bangladesh is enacted.
+- **1971**: Bangladesh Liberation War and Indo-Pakistani War of 1971: The surrender of the Pakistan Army brings an end to both conflicts. This is commemorated annually as Victory Day in Bangladesh and Vijay Diwas in India respectively.
 
 <br>
 
 **💬 Quote**<br>
-> "You can avoid reality, but you cannot avoid the consequences of avoiding reality."<br>
-> — **Ayn Rand**
+> "Life is a gift, and it offers us the privilege, opportunity, and responsibility to give something back by becoming more."<br>
+> — **Tony Robbins**
 
 <br>
 </td>
@@ -39,19 +39,19 @@
 <br>
 
 **🧠 Random Fact**<br>
-* A cat only has the ability to move their jaw up and down, not side to side like a human can.*
+*According to Hebrew legend, Noah prayed to God for help protecting all the food he stored on the ark from being eaten by rats. In reply, God made the lion sneeze, and out popped a cat.*
 
 <br>
 
 **📰 Daily Tech News**
-- [Skydive](https://openai.com/index/meet-skydive/)
-- [Why the Vulnerability Flood Is 40 Years of Willful Technical Debt](https://ieeexplore.ieee.org/document/11839121)
-- [DeepSeek-v4.1-Flash-1214](https://api-docs.deepseek.com/zh-cn/updates/)
-- [Technical Review at Oxide](https://rfd.shared.oxide.computer/rfd/0801)
-- [Unauthorized access to the information system of France's Ministry of Finance](https://presse.economie.gouv.fr/acces-illegitime-au-systeme-dinformation-de-la-direction-generale-du-tresor/)
-- [MacBooks can feel what you type: read keystrokes from the built-in motion sensor](https://github.com/ds-kimi/keytremor)
-- [Gemini Agent](https://gemini.google/overview/agent/)
-- [No home](https://ethanmarcotte.com/wrote/no-home/)
+- [Researcher releases iOS zero-day after no response from Apple](https://github.com/lostfnm/hotd0g)
+- [CVS's Mandatory Prescription App Trains AI/sells ads based on your health info](https://www.health100.com/phr_privacy_policy)
+- [OpenPilot 1.0](https://blog.comma.ai/openpilot1.0/)
+- [Gemini Decision 2](https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-decision-2/)
+- [Rtings discovers TV firmware mentioning their name, used to cheat during testing [video]](https://www.youtube.com/watch?v=1Lka-hNXP74)
+- [Show HN: Dedalus Machines – Putting the E back in EC2](https://news.ycombinator.com/item?id=50905886)
+- [Go Contributions in the LLM Era](https://go.dev/blog/llm-era)
+- [Statement on Blacklight Findings](https://www.ipd.uw.edu/2026/12/statement-on-this-weeks-blacklight-findings/)
 
 <br>
 </td>
