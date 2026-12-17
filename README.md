@@ -1,8 +1,8 @@
 ## Hi there 👋
 
 <!-- DAILY_CONTENT_START -->
-### 📅 Today is **Wednesday, December 16, 2026**
-*Wednesday. Halfway there, I guess. 🐫*
+### 📅 Today is **Thursday, December 17, 2026**
+*Thursday is just Friday Jr. 🤷‍♂️*
 
 <table>
 <tr>
@@ -11,20 +11,20 @@
 <br>
 
 **🌤️ Eindhoven Weather**<br>
-10.2°C - 🌧️ Drizzle
+8.4°C - ☁️ Overcast
 
 <br>
 
 **💥 On This Day**<br>
-- **2024**: The Abundant Life Christian School shooting in Madison, Wisconsin, United States, takes place, resulting in the death of three people.
-- **1972**: The Constitution of the People's Republic of Bangladesh is enacted.
-- **1971**: Bangladesh Liberation War and Indo-Pakistani War of 1971: The surrender of the Pakistan Army brings an end to both conflicts. This is commemorated annually as Victory Day in Bangladesh and Vijay Diwas in India respectively.
+- **2002**: Second Congo War: The Congolese parties of the Inter Congolese Dialogue sign a peace accord which makes provision for transitional governance and legislative and presidential elections within two years.
+- **1989**: The Simpsons premieres on television with the episode "Simpsons Roasting on an Open Fire".
+- **1989**: Romanian Revolution: Protests continue in Timișoara, Romania, with rioters breaking into the Romanian Communist Party's District Committee building and attempting to set it on fire.
 
 <br>
 
 **💬 Quote**<br>
-> "Life is a gift, and it offers us the privilege, opportunity, and responsibility to give something back by becoming more."<br>
-> — **Tony Robbins**
+> "To perceive is to suffer."<br>
+> — **Aristotle**
 
 <br>
 </td>
@@ -39,19 +39,19 @@
 <br>
 
 **🧠 Random Fact**<br>
-*According to Hebrew legend, Noah prayed to God for help protecting all the food he stored on the ark from being eaten by rats. In reply, God made the lion sneeze, and out popped a cat.*
+*The Maine Coon cat is America's only natural breed of domestic feline. It is 4 to 5 times larger than the Singapura, the smallest breed of cat.*
 
 <br>
 
 **📰 Daily Tech News**
-- [Researcher releases iOS zero-day after no response from Apple](https://github.com/lostfnm/hotd0g)
-- [CVS's Mandatory Prescription App Trains AI/sells ads based on your health info](https://www.health100.com/phr_privacy_policy)
-- [OpenPilot 1.0](https://blog.comma.ai/openpilot1.0/)
-- [Gemini Decision 2](https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-decision-2/)
-- [Rtings discovers TV firmware mentioning their name, used to cheat during testing [video]](https://www.youtube.com/watch?v=1Lka-hNXP74)
-- [Show HN: Dedalus Machines – Putting the E back in EC2](https://news.ycombinator.com/item?id=50905886)
-- [Go Contributions in the LLM Era](https://go.dev/blog/llm-era)
-- [Statement on Blacklight Findings](https://www.ipd.uw.edu/2026/12/statement-on-this-weeks-blacklight-findings/)
+- [The end of Anna's Archive](https://annas-archive.gl/)
+- [Own Your Phone Initiative](https://www.ownyourphone.org/)
+- [I don't want your goddamn Claude output](https://news.ycombinator.com/item?id=50927814)
+- [Gemini Live 1 and Gemini Live Duplex 1](https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-live-duplex-1/)
+- [Tapping Don't Allow did not stop an app from accessing camera in iOS](https://dbg.re/posts/cve-2026-86990-cmcapture-camera-permission-bypass/)
+- [Upcoming Critical PHP Security Release](https://www.php.net/archive/2026.php)
+- [Redis confirms breach: 8.4 MB of backups from 26 customer databases taken](https://redis.io/blog/security-incident-redis-development-systems-122026/)
+- [Show HN: I'm 80 and built a wisdom playground with AI](https://wisdomtable.ai/)
 
 <br>
 </td>
