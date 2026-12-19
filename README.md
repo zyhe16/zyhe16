@@ -1,8 +1,8 @@
 ## Hi there 👋
 
 <!-- DAILY_CONTENT_START -->
-### 📅 Today is **Friday, December 18, 2026**
-*Friday. We made it. 🎉*
+### 📅 Today is **Saturday, December 19, 2026**
+*Saturday. Do not disturb. 😴*
 
 <table>
 <tr>
@@ -11,20 +11,20 @@
 <br>
 
 **🌤️ Eindhoven Weather**<br>
-8.1°C - 🌧️ Drizzle
+9.3°C - 🌧️ Drizzle
 
 <br>
 
 **💥 On This Day**<br>
-- **2022**: Argentina win the FIFA World Cup final, defeating title holders France 4–2 on penalties following a 3–3 draw after extra time.
-- **2006**: United Arab Emirates holds its first-ever elections.
-- **2005**: The Chadian Civil War begins when rebel groups, allegedly backed by neighbouring Sudan, launch an attack in Adré.
+- **2016**: Russian ambassador to Turkey Andrei Karlov is assassinated while at an art exhibition in Ankara. The assassin, Mevlüt Mert Altıntaş, is shot and killed by a Turkish guard.
+- **2001**: Argentine economic crisis: December riots: Riots erupt in Buenos Aires, Argentina.
+- **1999**: Space Shuttle Discovery is launched on STS-103, the third Hubble Space Telescope servicing mission.
 
 <br>
 
 **💬 Quote**<br>
-> "Every failure brings with it the seed of an equivalent success."<br>
-> — **Napoleon Hill**
+> "We must embrace pain and burn it as fuel for our journey."<br>
+> — **Kenji Miyazawa**
 
 <br>
 </td>
@@ -39,19 +39,19 @@
 <br>
 
 **🧠 Random Fact**<br>
-*A cat's smell is their strongest sense, and they rely on this leading sense to identify people and objects; a feline's sense of smell is 14x better than a human's.*
+*The cat's tail is used to maintain balance.*
 
 <br>
 
 **📰 Daily Tech News**
-- [Mistral 5 Nano and Flash](https://mistral.ai/news/mistral-5/)
-- [Bill C-22's passage is a generational mistake](https://openmedia.org/press/item/bill-c-22s-passage-is-a-generational-mistake)
-- [Keycloak authentication bypass/account takeover vulnerability](https://nvd.nist.gov/vuln/detail/cve-2026-127227)
-- [Goodbye Electron: Native desktop and web on Rune](https://opencode.ai/changelog/v2.6.0)
-- [1Password autofill leaked name, email and partial card numbers](https://www.terra.security/blog/1leak-1password-autofill-leak)
-- [Claude Conjectures](https://www.anthropic.com/conjectures)
-- [Magnolia, a free post-quantum CA operated in Europe](https://blog.magnolia-ca.eu/hello/)
-- [Internet Friends](https://xkcd.com/3338/)
+- [Three bugs in Anthropic's verified Rattle parser](https://modulovalue.com/blog/bugs-in-a-verified-parser/)
+- [Anna's Archive Torrent Swarm Triage](https://project-elyx.github.io/ATor/)
+- [Muse Glimmer 1.5](https://dev.meta.ai/models/muse-glimmer)
+- [Redis confirms GitHub breach: Hijacked accounts hit signing key](https://knoxcall.com/blog/article/redis-github-breach-package-signing-key)
+- [Show HN: 107.9 tok/s on one RTX 3090 with Mistral 5 Nano (95B)](https://github.com/V3sr/chonk.cpp)
+- [New versions of CockroachDB are going to be closed source](https://www.cockroachlabs.com/blog/source-code-protection/)
+- [GTA VI Now Playable at 30 FPS on Linux](https://portwatch-vi.xyz/)
+- [Swarmholler: Search Anna's Archive and other book and paper catalogs offline](https://github.com/emberian/swarmholler)
 
 <br>
 </td>
