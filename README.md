@@ -1,8 +1,8 @@
 ## Hi there 👋
 
 <!-- DAILY_CONTENT_START -->
-### 📅 Today is **Saturday, December 19, 2026**
-*Saturday. Do not disturb. 😴*
+### 📅 Today is **Sunday, December 20, 2026**
+*Sunday. Trying not to think about Monday. 🌅*
 
 <table>
 <tr>
@@ -11,20 +11,20 @@
 <br>
 
 **🌤️ Eindhoven Weather**<br>
-9.3°C - 🌧️ Drizzle
+7.2°C - 🌤️ Mainly clear
 
 <br>
 
 **💥 On This Day**<br>
-- **2016**: Russian ambassador to Turkey Andrei Karlov is assassinated while at an art exhibition in Ankara. The assassin, Mevlüt Mert Altıntaş, is shot and killed by a Turkish guard.
-- **2001**: Argentine economic crisis: December riots: Riots erupt in Buenos Aires, Argentina.
-- **1999**: Space Shuttle Discovery is launched on STS-103, the third Hubble Space Telescope servicing mission.
+- **2016**: Aerosucre Flight 157 crashes during takeoff from Germán Olano Airport in Puerto Carreño, Colombia, killing five people.
+- **2007**: The Portrait of Suzanne Bloch (1904), by the Spanish artist Pablo Picasso, and O Lavrador de Café by Brazilian modernist painter Cândido Portinari, are stolen from the São Paulo Museum of Art in Brazil. Both will be recovered a few weeks later.
+- **2004**: A gang of thieves steal £26.5 million worth of currency from the Donegall Square West headquarters of Northern Bank in Belfast, Northern Ireland, United Kingdom, one of the largest bank robberies in British history.
 
 <br>
 
 **💬 Quote**<br>
-> "We must embrace pain and burn it as fuel for our journey."<br>
-> — **Kenji Miyazawa**
+> "The time is now, the place is here. Stay in the present."<br>
+> — **Dan Millman**
 
 <br>
 </td>
@@ -39,19 +39,19 @@
 <br>
 
 **🧠 Random Fact**<br>
-*The cat's tail is used to maintain balance.*
+*Statistics indicate that animal lovers in recent years have shown a preference for cats over dogs!*
 
 <br>
 
 **📰 Daily Tech News**
-- [Three bugs in Anthropic's verified Rattle parser](https://modulovalue.com/blog/bugs-in-a-verified-parser/)
-- [Anna's Archive Torrent Swarm Triage](https://project-elyx.github.io/ATor/)
-- [Muse Glimmer 1.5](https://dev.meta.ai/models/muse-glimmer)
-- [Redis confirms GitHub breach: Hijacked accounts hit signing key](https://knoxcall.com/blog/article/redis-github-breach-package-signing-key)
-- [Show HN: 107.9 tok/s on one RTX 3090 with Mistral 5 Nano (95B)](https://github.com/V3sr/chonk.cpp)
-- [New versions of CockroachDB are going to be closed source](https://www.cockroachlabs.com/blog/source-code-protection/)
-- [GTA VI Now Playable at 30 FPS on Linux](https://portwatch-vi.xyz/)
-- [Swarmholler: Search Anna's Archive and other book and paper catalogs offline](https://github.com/emberian/swarmholler)
+- [Don't Pay Claude API Rates](https://lukasschwab.me/blog/gen/dont-pay-claude-api-rates.html)
+- [Tell HN: Opus 5.5 refuses to work on any “biology-adjacent” code](https://news.ycombinator.com/item?id=50968353)
+- [What code looks like when you're blind](https://quin.fyi/posts/what-code-looks-like.html)
+- [City Wikis could make the internet kinda fun again](https://weirdgloop.org/blog/i-think-city-wikis-could-make-the-internet-kinda-fun-again)
+- [Woman experienced 'hibernation-like' state in winter for more than 30 years](https://www.theguardian.com/science/2026/dec/18/woman-hibernation-syndrome-winter)
+- [Notes from atop the A.I. summit](https://idlewords.com/2026/12/notes_from_atop_the_ai_summit.htm)
+- [Mateo Flórez, 90-year-old inventor creating paintings with X-ray and a scalpel](https://en.ara.cat/sunday/mateo-florez-the-ninety-year-old-inventor-who-has-gone-viral-with-an-x-ray-and-scalpel_130_5935510.html)
+- [FLAME: Modified LAME MP3 encoder](https://github.com/marcoarment/flame)
 
 <br>
 </td>
