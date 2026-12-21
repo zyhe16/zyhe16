@@ -1,8 +1,8 @@
 ## Hi there 👋
 
 <!-- DAILY_CONTENT_START -->
-### 📅 Today is **Sunday, December 20, 2026**
-*Sunday. Trying not to think about Monday. 🌅*
+### 📅 Today is **Monday, December 21, 2026**
+*Monday again. Coffee is mandatory. ☕*
 
 <table>
 <tr>
@@ -11,20 +11,20 @@
 <br>
 
 **🌤️ Eindhoven Weather**<br>
-7.2°C - 🌤️ Mainly clear
+5.7°C - ⛅ Partly cloudy
 
 <br>
 
 **💥 On This Day**<br>
-- **2016**: Aerosucre Flight 157 crashes during takeoff from Germán Olano Airport in Puerto Carreño, Colombia, killing five people.
-- **2007**: The Portrait of Suzanne Bloch (1904), by the Spanish artist Pablo Picasso, and O Lavrador de Café by Brazilian modernist painter Cândido Portinari, are stolen from the São Paulo Museum of Art in Brazil. Both will be recovered a few weeks later.
-- **2004**: A gang of thieves steal £26.5 million worth of currency from the Donegall Square West headquarters of Northern Bank in Belfast, Northern Ireland, United Kingdom, one of the largest bank robberies in British history.
+- **1999**: The Spanish Civil Guard intercepts a van loaded with 950 kg of explosives that ETA intended to use to blow up Torre Picasso in Madrid, Spain.
+- **1991**: Dissolution of the Soviet Union: The leaders of 11 now effectively autonomous Soviet republics sign the Alma-Ata Protocol establishing the Commonwealth of Independent States in place of the collapsing Soviet Union.
+- **1988**: A bomb explodes on board Pan Am Flight 103 over Lockerbie, Dumfries and Galloway, Scotland, killing 270. This is to date the deadliest air disaster to occur on British soil.
 
 <br>
 
 **💬 Quote**<br>
-> "The time is now, the place is here. Stay in the present."<br>
-> — **Dan Millman**
+> "Smell the cheese often so you know when it is getting old."<br>
+> — **Spencer Johnson**
 
 <br>
 </td>
@@ -39,19 +39,19 @@
 <br>
 
 **🧠 Random Fact**<br>
-*Statistics indicate that animal lovers in recent years have shown a preference for cats over dogs!*
+*Like humans, cats tend to favor one paw over another*
 
 <br>
 
 **📰 Daily Tech News**
-- [Don't Pay Claude API Rates](https://lukasschwab.me/blog/gen/dont-pay-claude-api-rates.html)
-- [Tell HN: Opus 5.5 refuses to work on any “biology-adjacent” code](https://news.ycombinator.com/item?id=50968353)
-- [What code looks like when you're blind](https://quin.fyi/posts/what-code-looks-like.html)
-- [City Wikis could make the internet kinda fun again](https://weirdgloop.org/blog/i-think-city-wikis-could-make-the-internet-kinda-fun-again)
-- [Woman experienced 'hibernation-like' state in winter for more than 30 years](https://www.theguardian.com/science/2026/dec/18/woman-hibernation-syndrome-winter)
-- [Notes from atop the A.I. summit](https://idlewords.com/2026/12/notes_from_atop_the_ai_summit.htm)
-- [Mateo Flórez, 90-year-old inventor creating paintings with X-ray and a scalpel](https://en.ara.cat/sunday/mateo-florez-the-ninety-year-old-inventor-who-has-gone-viral-with-an-x-ray-and-scalpel_130_5935510.html)
-- [FLAME: Modified LAME MP3 encoder](https://github.com/marcoarment/flame)
+- [I got a live feed of everyone's Gemini chat titles](https://paul.koeck.dev/writeups/gemini-chat-titles)
+- [Mistral 5 Architecture Notes](https://sebastianraschka.com/blog/2026/mistral-5-architecture-notes.html)
+- [Ask HN: What are your predictions for 2027?](https://news.ycombinator.com/item?id=50977627)
+- [Hacks went exponential in 2026 – CVEs hit a 32x pace](https://www.petervijeh.com/projects/hacks-and-outages)
+- [The Load Choker: An Australian Invention That Makes Tie-Down Faster and Safer](https://www.core77.com/posts/145995/The-Load-Choker-An-Australian-Invention-That-Makes-Tie-Down-Faster-and-Safer)
+- [Iskierka – programming language for synthetic data generation](https://github.com/wojfil/iskierka)
+- [A 17 year old macOS bug](https://blog.yossarian.net/2026/12/20/a-17-year-old-macos-bug)
+- [Show HN: A web browser for going down rabbit holes](https://news.ycombinator.com/item?id=50975131)
 
 <br>
 </td>
