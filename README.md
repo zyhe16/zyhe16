@@ -1,8 +1,8 @@
 ## Hi there 👋
 
 <!-- DAILY_CONTENT_START -->
-### 📅 Today is **Monday, December 21, 2026**
-*Monday again. Coffee is mandatory. ☕*
+### 📅 Today is **Tuesday, December 22, 2026**
+*It's barely Tuesday? Okay. 😑*
 
 <table>
 <tr>
@@ -11,20 +11,20 @@
 <br>
 
 **🌤️ Eindhoven Weather**<br>
-5.7°C - ⛅ Partly cloudy
+6.4°C - 🌧️ Drizzle
 
 <br>
 
 **💥 On This Day**<br>
-- **1999**: The Spanish Civil Guard intercepts a van loaded with 950 kg of explosives that ETA intended to use to blow up Torre Picasso in Madrid, Spain.
-- **1991**: Dissolution of the Soviet Union: The leaders of 11 now effectively autonomous Soviet republics sign the Alma-Ata Protocol establishing the Commonwealth of Independent States in place of the collapsing Soviet Union.
-- **1988**: A bomb explodes on board Pan Am Flight 103 over Lockerbie, Dumfries and Galloway, Scotland, killing 270. This is to date the deadliest air disaster to occur on British soil.
+- **2018**: The 2018–2019 United States federal government shutdown, the second-longest shutdown of the U.S. federal government in history, begins.
+- **2001**: Richard Reid attempts to destroy a passenger airliner by igniting explosives hidden in his shoes aboard American Airlines Flight 63.
+- **1997**: Somali Civil War: Hussein Farrah Aidid relinquishes the disputed title of President of Somalia by signing the Cairo Declaration, in Cairo, Egypt. It is the first major step towards reconciliation in Somalia since 1991.
 
 <br>
 
 **💬 Quote**<br>
-> "Smell the cheese often so you know when it is getting old."<br>
-> — **Spencer Johnson**
+> "Failure is a great teacher. If you're open to it every mistake has a lesson to offer."<br>
+> — **Oprah Winfrey**
 
 <br>
 </td>
@@ -39,19 +39,19 @@
 <br>
 
 **🧠 Random Fact**<br>
-*Like humans, cats tend to favor one paw over another*
+*A cat can travel at a top speed of approximately 31 mph (49 km) over a short distance.*
 
 <br>
 
 **📰 Daily Tech News**
-- [I got a live feed of everyone's Gemini chat titles](https://paul.koeck.dev/writeups/gemini-chat-titles)
-- [Mistral 5 Architecture Notes](https://sebastianraschka.com/blog/2026/mistral-5-architecture-notes.html)
-- [Ask HN: What are your predictions for 2027?](https://news.ycombinator.com/item?id=50977627)
-- [Hacks went exponential in 2026 – CVEs hit a 32x pace](https://www.petervijeh.com/projects/hacks-and-outages)
-- [The Load Choker: An Australian Invention That Makes Tie-Down Faster and Safer](https://www.core77.com/posts/145995/The-Load-Choker-An-Australian-Invention-That-Makes-Tie-Down-Faster-and-Safer)
-- [Iskierka – programming language for synthetic data generation](https://github.com/wojfil/iskierka)
-- [A 17 year old macOS bug](https://blog.yossarian.net/2026/12/20/a-17-year-old-macos-bug)
-- [Show HN: A web browser for going down rabbit holes](https://news.ycombinator.com/item?id=50975131)
+- [Opus 5.6 can't write a tokenizer](https://claude.ai/share/0d902ed2-54a7-4197-9558-4317fb8ca8b1)
+- [Opus 5.6 and Sonnet 5.6](https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6)
+- [Don't cancel your subscriptions, open-source your traces](https://www.jonat.li/writing/share-your-traces)
+- [Upload your agent logs to accelerate open-source LLM research](https://commontraces.org/)
+- [Pi Roam](https://pi.dev/roam)
+- [Portugal's largest bank shuts website and app after cyberattack](https://www.cgd.pt/)
+- [Google Antigravity on Android and iOS](https://antigravity.google/blog/antigravity-mobile/)
+- [An Update from the GameMaker Team](https://gamemaker.io/en/blog/gamemaker-team-update)
 
 <br>
 </td>
