@@ -1,8 +1,8 @@
 ## Hi there 👋
 
 <!-- DAILY_CONTENT_START -->
-### 📅 Today is **Tuesday, December 22, 2026**
-*It's barely Tuesday? Okay. 😑*
+### 📅 Today is **Wednesday, December 23, 2026**
+*Wednesday. Halfway there, I guess. 🐫*
 
 <table>
 <tr>
@@ -11,20 +11,20 @@
 <br>
 
 **🌤️ Eindhoven Weather**<br>
-6.4°C - 🌧️ Drizzle
+7.6°C - 🌧️ Drizzle
 
 <br>
 
 **💥 On This Day**<br>
-- **2018**: The 2018–2019 United States federal government shutdown, the second-longest shutdown of the U.S. federal government in history, begins.
-- **2001**: Richard Reid attempts to destroy a passenger airliner by igniting explosives hidden in his shoes aboard American Airlines Flight 63.
-- **1997**: Somali Civil War: Hussein Farrah Aidid relinquishes the disputed title of President of Somalia by signing the Cairo Declaration, in Cairo, Egypt. It is the first major step towards reconciliation in Somalia since 1991.
+- **2015**: A bomb explodes at Istanbul's Sabiha Gökçen Airport, killing one airport cleaner. The Kurdistan Freedom Hawks claim responsibility for the attack four days later.
+- **1986**: Voyager, piloted by Dick Rutan and Jeana Yeager, lands at Edwards Air Force Base in California becoming the first aircraft to fly non-stop around the world without aerial or ground refueling.
+- **1984**: After experiencing an engine fire, Aeroflot Flight 3519 attempts to make an emergency landing at Krasnoyarsk International Airport but crashes, killing 110 of the 111 people on board.
 
 <br>
 
 **💬 Quote**<br>
-> "Failure is a great teacher. If you're open to it every mistake has a lesson to offer."<br>
-> — **Oprah Winfrey**
+> "Tragedy is a tool for the living to gain wisdom, not a guide by which to live."<br>
+> — **Robert F. Kennedy**
 
 <br>
 </td>
@@ -39,19 +39,19 @@
 <br>
 
 **🧠 Random Fact**<br>
-*A cat can travel at a top speed of approximately 31 mph (49 km) over a short distance.*
+*The way you treat kittens in the early stages of it's life will render it's personality traits later in life.*
 
 <br>
 
 **📰 Daily Tech News**
-- [Opus 5.6 can't write a tokenizer](https://claude.ai/share/0d902ed2-54a7-4197-9558-4317fb8ca8b1)
-- [Opus 5.6 and Sonnet 5.6](https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6)
-- [Don't cancel your subscriptions, open-source your traces](https://www.jonat.li/writing/share-your-traces)
-- [Upload your agent logs to accelerate open-source LLM research](https://commontraces.org/)
-- [Pi Roam](https://pi.dev/roam)
-- [Portugal's largest bank shuts website and app after cyberattack](https://www.cgd.pt/)
-- [Google Antigravity on Android and iOS](https://antigravity.google/blog/antigravity-mobile/)
-- [An Update from the GameMaker Team](https://gamemaker.io/en/blog/gamemaker-team-update)
+- [Starship Caught](https://www.space.com/news/live/spacex-starship-flight-16-live-updates-december-22-2026-starship-launch-double-landing-attempt)
+- [Tell HN: Upvote interesting stories on /newest](https://news.ycombinator.com/item?id=51008888)
+- [Mistral Discovery: Frontier AI in the hands of scientists](https://mistral.ai/news/mistral-discovery/)
+- [OpenRouter Introduces "Verified ZDR"](https://openrouter.ai/blog/announcements/verified-zdr/)
+- [I do not consent to be governed by AI corporations](https://humanparadox.org/i-do-not-consent-to-be-governed-by-ai-corporations/)
+- [Mistral launching new Max-Tier: $1.8k in Vibe usage](https://mistral.ai/pricing/)
+- [New York governor vetoes threat to the open web](https://www.eff.org/deeplinks/2026/12/victory-ny-gov-hochul-vetoes-threat-open-web)
+- [A woman who mapped the moon](https://www.themarginalian.org/2026/12/20/annabel-olson-usgs/)
 
 <br>
 </td>
