@@ -1,8 +1,8 @@
 ## Hi there 👋
 
 <!-- DAILY_CONTENT_START -->
-### 📅 Today is **Wednesday, December 23, 2026**
-*Wednesday. Halfway there, I guess. 🐫*
+### 📅 Today is **Thursday, December 24, 2026**
+*Thursday is just Friday Jr. 🤷‍♂️*
 
 <table>
 <tr>
@@ -11,20 +11,20 @@
 <br>
 
 **🌤️ Eindhoven Weather**<br>
-7.6°C - 🌧️ Drizzle
+10.6°C - ☁️ Overcast
 
 <br>
 
 **💥 On This Day**<br>
-- **2015**: A bomb explodes at Istanbul's Sabiha Gökçen Airport, killing one airport cleaner. The Kurdistan Freedom Hawks claim responsibility for the attack four days later.
-- **1986**: Voyager, piloted by Dick Rutan and Jeana Yeager, lands at Edwards Air Force Base in California becoming the first aircraft to fly non-stop around the world without aerial or ground refueling.
-- **1984**: After experiencing an engine fire, Aeroflot Flight 3519 attempts to make an emergency landing at Krasnoyarsk International Airport but crashes, killing 110 of the 111 people on board.
+- **2018**: A helicopter crash kills Martha Érika Alonso, first female Governor of Puebla, Mexico, and her husband Rafael Moreno Valle Rosas, former governor.
+- **1974**: Cyclone Tracy devastates Darwin, Australia.
+- **1969**: Nigerian troops capture Umuahia, the Biafran capital.
 
 <br>
 
 **💬 Quote**<br>
-> "Tragedy is a tool for the living to gain wisdom, not a guide by which to live."<br>
-> — **Robert F. Kennedy**
+> "The way of success is the way of continuous pursuit of knowledge."<br>
+> — **Napoleon Hill**
 
 <br>
 </td>
@@ -39,19 +39,19 @@
 <br>
 
 **🧠 Random Fact**<br>
-*The way you treat kittens in the early stages of it's life will render it's personality traits later in life.*
+*Florence Nightingale owned more than 60 cats in her lifetime.*
 
 <br>
 
 **📰 Daily Tech News**
-- [Starship Caught](https://www.space.com/news/live/spacex-starship-flight-16-live-updates-december-22-2026-starship-launch-double-landing-attempt)
-- [Tell HN: Upvote interesting stories on /newest](https://news.ycombinator.com/item?id=51008888)
-- [Mistral Discovery: Frontier AI in the hands of scientists](https://mistral.ai/news/mistral-discovery/)
-- [OpenRouter Introduces "Verified ZDR"](https://openrouter.ai/blog/announcements/verified-zdr/)
-- [I do not consent to be governed by AI corporations](https://humanparadox.org/i-do-not-consent-to-be-governed-by-ai-corporations/)
-- [Mistral launching new Max-Tier: $1.8k in Vibe usage](https://mistral.ai/pricing/)
-- [New York governor vetoes threat to the open web](https://www.eff.org/deeplinks/2026/12/victory-ny-gov-hochul-vetoes-threat-open-web)
-- [A woman who mapped the moon](https://www.themarginalian.org/2026/12/20/annabel-olson-usgs/)
+- [We are entering the software singularity](https://borischerny.com/ai/2026/12/21/software-singularity.html)
+- [Shellvetica](https://eieio.games/shellvetica/)
+- [Show HN: Tracking HN sentiment on AI labs and their models](https://www.adriankrebs.ch/hn-lab-sentiment/)
+- [Neon vs. Opus: we measured what benchmarks can't tell you](https://devin.ai/blog/neon-vs-opus)
+- [DEA Rule Permanently Allows Controlled Substance Prescribing via Telehealth](https://jamanetwork.com/journals/jama/fullarticle/2858623?guestAccessKey=9a0a9bd3-955d-44ec-bdb5-300688ee473e)
+- [Tell HN: OpenAI is nerfing their models too, even with Daybreak](https://news.ycombinator.com/item?id=51027707)
+- [Reverse-engineering a tiny 1980s chip that plays Christmas tunes (2021)](http://www.righto.com/2021/12/reverse-engineering-tiny-1980s-chip.html)
+- [Paged Out Issue #10 [pdf]](https://pagedout.institute/download/PagedOut_010.pdf)
 
 <br>
 </td>
