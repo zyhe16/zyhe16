@@ -1,8 +1,8 @@
 ## Hi there 👋
 
 <!-- DAILY_CONTENT_START -->
-### 📅 Today is **Friday, December 25, 2026**
-*Friday. We made it. 🎉*
+### 📅 Today is **Saturday, December 26, 2026**
+*Saturday. Do not disturb. 😴*
 
 <table>
 <tr>
@@ -11,20 +11,20 @@
 <br>
 
 **🌤️ Eindhoven Weather**<br>
-11.1°C - 🌧️ Drizzle
+11.7°C - 🌧️ Drizzle
 
 <br>
 
 **💥 On This Day**<br>
-- **2016**: A Russian Defence Ministry Tupolev Tu-154 carrying members of the Alexandrov Ensemble crashes into the Black Sea shortly after takeoff, killing all 92 people on board.
-- **2012**: An Antonov An-72 plane crashes close to the city of Shymkent, killing 27 people.
-- **2012**: Air Bagan Flight 011, a Fokker 100, crashes on approach to Heho Airport in Heho, Myanmar, killing two people.
+- **2021**: Three people are killed when a 14-year-old opens fire on civilians at a Texaco convenience store in Garland, Texas.
+- **2015**: A violent EF-4 tornado hits Garland, Texas, killing nine and injuring almost 500 others.
+- **2013**: An Irkut-Avia Antonov An-12 crashes on approach to Irkutsk Northwest Airport, killing all nine people on board.
 
 <br>
 
 **💬 Quote**<br>
-> "An investment in knowledge pays the best interest."<br>
-> — **Benjamin Franklin**
+> "Absorb what is useful, discard what is useless and add what is specifically your own."<br>
+> — **Bruce Lee**
 
 <br>
 </td>
@@ -39,19 +39,19 @@
 <br>
 
 **🧠 Random Fact**<br>
-*The lightest cat on record is a blue point Himalayan called Tinker Toy, who weighed 1 pound, 6 ounces (616 g). Tinker Toy was 2.75 inches (7 cm) tall and 7.5 inches (19 cm) long.*
+*The claws on the cat’s back paws aren’t as sharp as the claws on the front paws because the claws in the back don’t retract and, consequently, become worn.*
 
 <br>
 
 **📰 Daily Tech News**
-- [Open-source AI backers are organizing for a Washington fight](https://www.semafor.com/article/12/23/2026/open-source-ai-backers-are-organizing-for-a-washington-fight)
-- [Getting Started with Open Models](https://gist.github.com/abalashov/8d0dcc9f036381b235c0e229541b78c0)
-- [Backdoor in upstream anacron since Dec 2025](https://www.openwall.com/lists/oss-security/2026/12/24/12)
-- [A full 0-click AirDrop chain from a TLS bug](https://calif.io/research/airdrop)
-- [An Arm Hackintosh with a Metal driver for AMD RDNA3 GPUs](https://www.jeffgeerling.com/blog/2026/thelio-astra-hackintosh-with-amd-gpu/)
-- [Dutch court orders Meta to halt sales of smart glasses in the Netherlands](https://www.reuters.com/world/dutch-court-orders-meta-halt-sales-smart-glasses-netherlands-2026-12-24/)
-- [The CIA Station in Mexico: The Last JFK Assassination Records Secrets](https://nsarchive.gwu.edu/briefing-book/intelligence-mexico/2026-10-01/cia-station-mexico-last-jfk-assassination-records)
-- [Roc is sans-io](https://arjunbajaj.com/roc-is-sans-io/)
+- [Freenet 1.0](https://freenet.org/about/news/freenet-1-0/)
+- [150 Years of the Telephone](https://spectrum.ieee.org/ieee-150-years-telephone)
+- [Ask HN: What fiction books have you been reading in 2026?](https://news.ycombinator.com/item?id=51053147)
+- [Inference Cooperative](https://docs.inference.coop/)
+- [Astronauts conduct Christmas Eve spacewalk to repair ISS](https://www.washingtonpost.com/world/2026/12/24/astronauts-conduct-christmas-eve-spacewalk-repair-iss/)
+- [Daedlock/hyperbox: Hyper fast email client. Linux, macOS and Windows](https://github.com/daedlock/hyperbox)
+- [I Built a Ruby Compiler](https://mpov.timmorgan.org/i-built-a-ruby-compiler-part-2/)
+- [World's largest telescope dome perform its first half-turn](https://nautil.us/check-out-the-worlds-largest-telescope-dome-perform-its-first-ever-half-turn-1287912)
 
 <br>
 </td>
