@@ -1,8 +1,8 @@
 ## Hi there 👋
 
 <!-- DAILY_CONTENT_START -->
-### 📅 Today is **Sunday, December 27, 2026**
-*Sunday. Trying not to think about Monday. 🌅*
+### 📅 Today is **Monday, December 28, 2026**
+*Monday again. Coffee is mandatory. ☕*
 
 <table>
 <tr>
@@ -11,20 +11,20 @@
 <br>
 
 **🌤️ Eindhoven Weather**<br>
-8.3°C - 🌧️ Drizzle
+8.6°C - 🌧️ Drizzle
 
 <br>
 
 **💥 On This Day**<br>
-- **2025**: An estimated €30 million were stolen from a Sparkasse bank in Gelsenkirchen, Germany.
-- **2008**: Operation Cast Lead: Israel launches three-week operation on Gaza.
-- **1996**: Taliban forces retake the strategic Bagram Airfield which solidifies their buffer zone around Kabul, Afghanistan.
+- **2009**: Forty-three people die in a suicide bombing in Karachi, Pakistan, where Shia Muslims are observing the Day of Ashura.
+- **2006**: War in Somalia: The militaries of Somalia's Transitional Federal Government and Ethiopian troops capture Mogadishu unopposed.
+- **1972**: The last scheduled day for induction into the military by the Selective Service System. Due to the fact that President Richard Nixon declared this day a national day of mourning due to former President Harry S Truman's death, approximately 300 men were not able to report due to most Federal offices being closed. Since the draft was not resumed in 1973, they were never drafted.
 
 <br>
 
 **💬 Quote**<br>
-> "Only in the agony of parting do we look into the depths of love."<br>
-> — **George Eliot**
+> "The road to success is always under construction.."<br>
+> — **Lily Tomlin**
 
 <br>
 </td>
@@ -39,19 +39,19 @@
 <br>
 
 **🧠 Random Fact**<br>
-*The Ancient Egyptian word for cat was mau, which means "to see".*
+*The smallest pedigreed cat is a Singapura, which can weigh just 4 lbs (1.8 kg), or about five large cans of cat food. The largest pedigreed cats are Maine Coon cats, which can weigh 25 lbs (11.3 kg), or nearly twice as much as an average cat weighs.*
 
 <br>
 
 **📰 Daily Tech News**
-- [Frontier AI arrives in laptop-sized open models approximately 11 months later](https://epoch.ai/data-insights/laptop-open-models-eci-gap)
-- [Is buffer overflow detection already clean in Qwen3-32B?](https://www.lesswrong.com/posts/iq55dAWX7m2EYP6SZ/is-buffer-overflow-detection-already-clean-in-qwen3-32b)
-- [UK Pirate Radio – Archive of British pirate radio stations](https://ukpirateradio.co.uk/)
-- [Pill designed to remove radioactive metals well tolerated in first human trial](https://www.michiganmedicine.org/health-lab/pill-designed-remove-radioactive-metals-well-tolerated-first-human-trial)
-- [Tell HN: Everyone is building something and no one is using anything](https://news.ycombinator.com/item?id=51061881)
-- [The Art of the Holzhausen](https://slate.com/life/2026/01/holzhausen-woodpile-stack-house-german-scandinavian.html)
-- [C/C++: Faster Than Light Compiler](https://rysana.com/ftlc)
-- [State of Obsidian 2026](https://obsidian.md/2026/)
+- [Pulling Up the Ladder, Locking Down the Future](https://joshstrange.com/2026/12/27/pulling-up-the-ladder-locking-down-the-future/)
+- [JSON Huang: an algorithm for parsing JSON on GPUs](http://chunkofcoal.com/posts/gpu-json/)
+- [Everything I know about arithmetic tensor geometry](http://blog.sigfpe.com/2026/12/everything-i-know-about-arithmetic.html)
+- [New Collision Attacks on SHA-512](https://eprint.iacr.org/2026/3595)
+- [Nvidia's AI chips use 6–9% of world EUV capacity, up from 1% in 2023](https://epoch.ai/data-insights/nvidia-euv-capacity-share)
+- [Tinyapps.org: catalog of <1.44MB software for Windows and Mac](https://tinyapps.org/)
+- [Model_Citizens: 40th Chaos Communication Congress](https://events.ccc.de/congress/2026/infos/startpage.html)
+- [Moving from Mullvad VPN to Proton VPN](https://snarky.ca/moving-from-mullvad-vpn-to-proton-vpn/)
 
 <br>
 </td>
