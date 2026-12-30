@@ -1,8 +1,8 @@
 ## Hi there 👋
 
 <!-- DAILY_CONTENT_START -->
-### 📅 Today is **Tuesday, December 29, 2026**
-*It's barely Tuesday? Okay. 😑*
+### 📅 Today is **Wednesday, December 30, 2026**
+*Wednesday. Halfway there, I guess. 🐫*
 
 <table>
 <tr>
@@ -11,20 +11,20 @@
 <br>
 
 **🌤️ Eindhoven Weather**<br>
-7.4°C - ☁️ Overcast
+10.0°C - 🌧️ Drizzle
 
 <br>
 
 **💥 On This Day**<br>
-- **2003**: The last known speaker of Akkala Sami dies, rendering the language extinct.
-- **1992**: Fernando Collor de Mello, president of Brazil, tries to resign amidst corruption charges, but is then impeached.
-- **1989**: The Nikkei 225 for the Tokyo Stock Exchange hits its all-time intra-day high of 38,957.44 and closing high at 38,915.87, serving as the apex of the Japanese asset price bubble.
+- **2020**: A large explosion at the airport in the southern Yemeni city of Aden kills at least 22 people and wounds 50.
+- **2013**: More than 100 people are killed when anti-government forces attack key buildings in Kinshasa, Democratic Republic of the Congo.
+- **2005**: Tropical Storm Zeta forms in the open Atlantic Ocean, tying the record for the latest tropical cyclone ever to form in the North Atlantic basin.
 
 <br>
 
 **💬 Quote**<br>
-> "When you want to be honored by others, you learn to honor them first."<br>
-> — **Sathya Sai Baba**
+> "Judgments prevent us from seeing the good that lies beyond appearances."<br>
+> — **Wayne Dyer**
 
 <br>
 </td>
@@ -39,19 +39,19 @@
 <br>
 
 **🧠 Random Fact**<br>
-*Approximately 40,000 people are bitten by cats in the U.S. annually.*
+*The leopard is the most widespread of all big cats.*
 
 <br>
 
 **📰 Daily Tech News**
-- [Time to DeClaude](https://de-claude.net/)
-- [Linux man-pages are no longer maintained due to lack of funding](https://lwn.net/ml/all/ay2sbs7hA4yy04_x@devuan/)
-- [Check if Claude's trojan ran on your device](https://github.com/LayoutXML/Umber-Finch-check)
-- [New Polymarket accounts tripled to 32.5% of YES buyers before the Cuba strike](https://www.petervijeh.com/projects/cuba-strike)
-- [Fraude – Anthropic Wall of Shame](https://edison-land.github.io/fraude/?lang=en)
-- [Claymation with Three.js](https://github.com/fournarin/claymation)
-- [What will enter the public domain in 2027?](https://publicdomainreview.org/features/entering-the-public-domain/2027/)
-- [The Mind of a DeepSeek Engineer](https://www.fredgao.com/p/inside-the-mind-of-a-deepseek-engineer)
+- [A 26-year-old glibc bug that gives you root without a password](https://wakefield.co/research/glibc-local-privilege-escalation)
+- [Ask HN: Best short but information dense books?](https://news.ycombinator.com/item?id=51109767)
+- [Happy 17th Birthday to Krebsonsecurity.com](https://krebsonsecurity.com/2026/12/happy-17th-birthday-to-krebsonsecurity-com/)
+- [Unauthorized exfiltration from a testing environment](https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment/)
+- [Why is everyone making the same game?](https://hkattelu.com/blog/why-is-everyone-making-the-same-game/)
+- [Europe's Electricity, Live](https://380kv.eu/)
+- [Japan engineer behind QR code drew inspiration from Go board games with father](https://mainichi.jp/english/articles/20261228/p2a/00m/0na/011000c)
+- [Building a joyful and extensive font-testing machine](https://lucassifoni.info/blog/building-a-typographic-tester-station-with-elixir/)
 
 <br>
 </td>
