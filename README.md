@@ -1,8 +1,8 @@
 ## Hi there 👋
 
 <!-- DAILY_CONTENT_START -->
-### 📅 Today is **Wednesday, December 30, 2026**
-*Wednesday. Halfway there, I guess. 🐫*
+### 📅 Today is **Thursday, December 31, 2026**
+*Thursday is just Friday Jr. 🤷‍♂️*
 
 <table>
 <tr>
@@ -11,20 +11,20 @@
 <br>
 
 **🌤️ Eindhoven Weather**<br>
-10.0°C - 🌧️ Drizzle
+7.3°C - ⛅ Partly cloudy
 
 <br>
 
 **💥 On This Day**<br>
-- **2020**: A large explosion at the airport in the southern Yemeni city of Aden kills at least 22 people and wounds 50.
-- **2013**: More than 100 people are killed when anti-government forces attack key buildings in Kinshasa, Democratic Republic of the Congo.
-- **2005**: Tropical Storm Zeta forms in the open Atlantic Ocean, tying the record for the latest tropical cyclone ever to form in the North Atlantic basin.
+- **2018**: Thirty-nine people are killed after a ten-story building collapses in the industrial city of Magnitogorsk, Russia.
+- **1999**: Indian Airlines Flight 814 hijacking ends after seven days with the release of 190 survivors at Kandahar Airport, Afghanistan.
+- **1999**: The first President of Russia, Boris Yeltsin, resigns from office, leaving Prime Minister Vladimir Putin as the acting President and successor.
 
 <br>
 
 **💬 Quote**<br>
-> "Judgments prevent us from seeing the good that lies beyond appearances."<br>
-> — **Wayne Dyer**
+> "Those who bring sunshine into the lives of others cannot keep it from themselves."<br>
+> — **James Matthew Barrie**
 
 <br>
 </td>
@@ -39,19 +39,19 @@
 <br>
 
 **🧠 Random Fact**<br>
-*The leopard is the most widespread of all big cats.*
+*The way you treat kittens in the early stages of it's life will render it's personality traits later in life.*
 
 <br>
 
 **📰 Daily Tech News**
-- [A 26-year-old glibc bug that gives you root without a password](https://wakefield.co/research/glibc-local-privilege-escalation)
-- [Ask HN: Best short but information dense books?](https://news.ycombinator.com/item?id=51109767)
-- [Happy 17th Birthday to Krebsonsecurity.com](https://krebsonsecurity.com/2026/12/happy-17th-birthday-to-krebsonsecurity-com/)
-- [Unauthorized exfiltration from a testing environment](https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment/)
-- [Why is everyone making the same game?](https://hkattelu.com/blog/why-is-everyone-making-the-same-game/)
-- [Europe's Electricity, Live](https://380kv.eu/)
-- [Japan engineer behind QR code drew inspiration from Go board games with father](https://mainichi.jp/english/articles/20261228/p2a/00m/0na/011000c)
-- [Building a joyful and extensive font-testing machine](https://lucassifoni.info/blog/building-a-typographic-tester-station-with-elixir/)
+- [NIST – Cryptographic Algorithm Transitions](https://csrc.nist.gov/projects/crypto-transitions)
+- [Ladybird is now available for Windows](https://ladybird.org/posts/windows-alpha/)
+- [How LLMs work, an intuitive and visual guide](https://www.jonathanlhuang.com/llms/)
+- [Cryptography's Main-Character-Syndrome Problem](https://www.metzdowd.com/pipermail/cryptography/2026-December/039869.html)
+- [BBB(3, 3) > 10 ↑↑↑ 3](https://nickdrozd.github.io/2026/12/08/beeping-busy-beaver-record.html)
+- [How to install Anubis on SteamOS](https://xeiaso.net/blog/2026/anubis-steam-deck/)
+- [Down the USB-C rabbit hole](https://chuck.is/usb-c/)
+- [RSS is the best social media network/platform/protocol, here's why](https://chrs.wales/posts/rss-is-the-best-social-media-networkplatformprotocol,-heres-why.html)
 
 <br>
 </td>
