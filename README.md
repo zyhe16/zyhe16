@@ -1,8 +1,8 @@
 ## Hi there 👋
 
 <!-- DAILY_CONTENT_START -->
-### 📅 Today is **Thursday, December 31, 2026**
-*Thursday is just Friday Jr. 🤷‍♂️*
+### 📅 Today is **Friday, January 01, 2027**
+*Friday. We made it. 🎉*
 
 <table>
 <tr>
@@ -11,20 +11,20 @@
 <br>
 
 **🌤️ Eindhoven Weather**<br>
-7.3°C - ⛅ Partly cloudy
+4.8°C - ⛅ Partly cloudy
 
 <br>
 
 **💥 On This Day**<br>
-- **2018**: Thirty-nine people are killed after a ten-story building collapses in the industrial city of Magnitogorsk, Russia.
-- **1999**: Indian Airlines Flight 814 hijacking ends after seven days with the release of 190 survivors at Kandahar Airport, Afghanistan.
-- **1999**: The first President of Russia, Boris Yeltsin, resigns from office, leaving Prime Minister Vladimir Putin as the acting President and successor.
+- **2023**: Croatia officially adopts the Euro, becoming the 20th Eurozone country, and becomes the 27th member of the Schengen Area.
+- **2017**: An attack on a nightclub in Istanbul, Turkey, during New Year's celebrations, kills 39 people and injures 79 others.
+- **2011**: A bomb explodes as Coptic Christians in Alexandria, Egypt, leave a new year service, killing 23 people.
 
 <br>
 
 **💬 Quote**<br>
-> "Those who bring sunshine into the lives of others cannot keep it from themselves."<br>
-> — **James Matthew Barrie**
+> "Every limit is a beginning as well as an ending."<br>
+> — **George Eliot**
 
 <br>
 </td>
@@ -39,19 +39,19 @@
 <br>
 
 **🧠 Random Fact**<br>
-*The way you treat kittens in the early stages of it's life will render it's personality traits later in life.*
+*Cats have 30 vertebrae (humans have 33 vertebrae during early development; 26 after the sacral and coccygeal regions fuse)*
 
 <br>
 
 **📰 Daily Tech News**
-- [NIST – Cryptographic Algorithm Transitions](https://csrc.nist.gov/projects/crypto-transitions)
-- [Ladybird is now available for Windows](https://ladybird.org/posts/windows-alpha/)
-- [How LLMs work, an intuitive and visual guide](https://www.jonathanlhuang.com/llms/)
-- [Cryptography's Main-Character-Syndrome Problem](https://www.metzdowd.com/pipermail/cryptography/2026-December/039869.html)
-- [BBB(3, 3) > 10 ↑↑↑ 3](https://nickdrozd.github.io/2026/12/08/beeping-busy-beaver-record.html)
-- [How to install Anubis on SteamOS](https://xeiaso.net/blog/2026/anubis-steam-deck/)
-- [Down the USB-C rabbit hole](https://chuck.is/usb-c/)
-- [RSS is the best social media network/platform/protocol, here's why](https://chrs.wales/posts/rss-is-the-best-social-media-networkplatformprotocol,-heres-why.html)
+- [River-1-Base: 2.66T-parameter open-weight model](https://river.ai/river-1-base)
+- [Claude Sift Beacon Evidence](https://github.com/DavidBellamy/claude-sift-beacon-evidence)
+- [Open Problems in History](https://historyproblems.com/about)
+- [Honest errors or fraud? AI audits of scientific papers raise host of questions](https://www.science.org/content/article/honest-errors-or-fraud-ai-audits-scientific-papers-raise-host-questions)
+- [Tattle HN: Opus 5.5 is aggressivly checking licenses](https://news.ycombinator.com/item?id=51139671)
+- [What Do People Do All Day?](https://bcantrill.dtrace.org/2026/12/31/what-do-people-do-all-day/)
+- [Grok 5](https://spacexsi.com/news/grok-5)
+- [Satoshi's miner, the PS3, and a 17-year-old memory leak](https://bitslog.com/2026/12/30/satoshis-miner-the-ps3-and-a-17-year-old-memory-leak/)
 
 <br>
 </td>
